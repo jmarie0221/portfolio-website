@@ -1,0 +1,15 @@
+# Installed packages and Firebase's local files
+node_modules/
+.firebase/
+firebase-debug.log
+
+# Private keys and passwords
+.env
+.env.*
+*.pem
+*.key
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini

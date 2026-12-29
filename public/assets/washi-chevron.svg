@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="36" viewBox="0 0 180 36">
+  <defs>
+    <pattern id="p" width="24" height="18" patternUnits="userSpaceOnUse">
+      <rect width="24" height="18" fill="#F6F2EA" fill-opacity="0.9"/>
+      <polyline points="0,12 12,4 24,12" fill="none" stroke="#5E4B68" stroke-width="3" stroke-opacity="0.7"/>
+      <polyline points="0,18 12,10 24,18" fill="none" stroke="#D98A2B" stroke-width="2.5" stroke-opacity="0.75"/>
+    </pattern>
+  </defs>
+  <polygon points="0,0 180,0 176,6 180,12 176,18 180,24 176,30 180,36 0,36 4,30 0,24 4,18 0,12 4,6" fill="url(#p)"/>
+</svg>

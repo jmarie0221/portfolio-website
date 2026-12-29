@@ -1,0 +1,2251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jennie Davis | Product Owner &amp; Certified ScrumMaster</title>
+  <meta name="description" content="User experience, customer experience, and operations, with 15+ years translating between business and technical teams. See my case studies and the apps I'm building." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jenniemdavis.com/" />
+  <meta property="og:image" content="https://jenniemdavis.com/images/2026-12-27_og-banner.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Jennie Davis, Product Owner and Certified ScrumMaster, pictured in a jean jacket on the label of a vinyl record. jenniemdavis.com" />
+  <meta name="twitter:image" content="https://jenniemdavis.com/images/2026-12-27_og-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://jenniemdavis.com/" />
+  <meta property="og:title" content="Jennie Davis | Product Owner &amp; Certified ScrumMaster" />
+  <meta property="og:description" content="User experience, customer experience, and operations, with 15+ years translating between business and technical teams. See my case studies and the apps I'm building." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Just+Another+Hand&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,350;1,9..144,700&family=Style+Script&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="images/Me.webp" type="image/webp" fetchpriority="high" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-stone: #F6F4EF;
+      --bg-surface: #FFFFFF;
+      --bg-muted: #ECE8DF;
+      --ink-primary: #1F2421;
+      --ink-secondary: #4D5651;
+      --ink-muted: #76807A;
+      --pnw-evergreen: #23483D;
+      --purple-smoky: #5E4B68;
+      --purple-plum: #7C6787;
+      --purple-tint: #EFEBF2;
+      --amber-toasted: #C47D2B;
+      --pacific-teal: #246A73;
+      --terracotta: #C2593F;
+      --cobalt-indigo: #36558F;
+      --border-subtle: #DED8CC;
+      --shadow-sm: 0 2px 8px rgba(31, 36, 33, 0.05);
+      --shadow-md: 0 10px 28px rgba(31, 36, 33, 0.08);
+      --shadow-lg: 0 18px 40px rgba(31, 36, 33, 0.14);
+      --font-serif: 'Fraunces', Georgia, serif;
+      --font-script: 'Style Script', cursive;
+      --font-caption: 'Just Another Hand', cursive;
+      --label-color: #C47D2B;
+      --font-sans: 'Quicksand', -apple-system, BlinkMacSystemFont, sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --max-width: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-variant-numeric: lining-nums; margin: 0; font-family: var(--font-sans); font-weight: 500; background: var(--bg-stone); color: var(--ink-primary); line-height: 1.65; }
+    img { max-width: 100%; display: block; }
+    a { color: var(--purple-smoky); text-decoration: none; }
+    a:hover { color: var(--pnw-evergreen); }
+    .container { width: 100%; max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+
+    .site-header { position: sticky; top: 0; z-index: 100; background: rgba(236, 229, 216, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #DDD3C2; }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .brand-mark { display: flex; align-items: center; gap: 12px; font-family: var(--font-sans); letter-spacing:-0.01em; font-weight: 700; font-size: 1.25rem; color: var(--ink-primary); }
+    .brand-badge { width: 36px; height: 36px; border-radius: 10px; background: linear-gradient(135deg, var(--pnw-evergreen), var(--purple-smoky)); color: #fff; display: grid; place-items: center; font-family: var(--font-sans); font-weight: 700; font-size: 0.95rem; line-height: 1; }
+    .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; margin: 0; padding: 0; }
+    .site-header .nav-link { color: var(--ink-secondary); }
+    .nav-links a { font-size: 0.92rem; font-weight: 600; color: var(--ink-secondary); }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 20px; border-radius: 999px; font-family: var(--font-sans); font-size: 0.92rem; font-weight: 600; cursor: pointer; border: 1.5px solid transparent; transition: all 0.2s ease; }
+    .btn-primary { background: var(--purple-smoky); color: #fff; }
+    .btn-purple { background: var(--purple-smoky); color: #fff; }
+    .btn-outline { background: #FCFBF8; border-color: #D8CFC0; color: var(--ink-primary); }
+
+    .hero { padding: 52px 0 28px; border-bottom: 1px solid var(--border-subtle); }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 44px; align-items: end; }
+    .eyebrow { display: inline-flex; padding: 6px 14px; border-radius: 999px; background: #DCE8E0; color: var(--pnw-evergreen); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 16px; }
+    .hero h1 { font-family: var(--font-serif); font-size: clamp(2.1rem, 4vw, 3.05rem); line-height: 1.15; margin: 0 0 16px; }
+    .hero-lead { font-size: 1.13rem; color: var(--ink-secondary); margin: 0 0 24px; }
+    .hero-lead:has(+ .hero-lead) { margin-bottom: 14px; }
+    .hero-metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; padding-top: 14px; margin-top:-6px; border-top: 1px solid var(--border-subtle); }
+    .metric-value { font-family: var(--font-serif); font-size: 1.4rem; font-weight: 700; color: var(--pnw-evergreen); }
+    .metric-label { font-size: 0.84rem; line-height: 1.5; font-weight: 600; color: #5F6963; }
+    .hero-portrait-card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 16px; box-shadow: var(--shadow-md); }
+    /* Computer widths: the photo card sits on the last line of the metrics, whatever the intro length. */
+    @media (min-width: 901px) { .hero-portrait-card { margin-bottom: 5px; } }
+    .hero-portrait-card img { width: 100%; border-radius: var(--radius-md); }
+    .portrait-caption { display: flex; justify-content: space-between; padding-top: 12px; font-size: 0.86rem; font-weight: 600; color: var(--ink-secondary); }
+
+    .section { padding: 44px 0; }
+    .section-header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 32px; }
+    .section-kicker { font-family: var(--font-script); word-spacing: 0.1em; font-size: 1.8rem; font-weight: 400; line-height: 1.15; letter-spacing: 0; color: var(--label-color); margin-bottom: -3px; }
+    .section-title { font-family: var(--font-serif); font-size: clamp(1.75rem, 3vw, 2.3rem); margin: 0; }
+
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-pill { padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border-subtle); background: var(--bg-surface); color: var(--ink-secondary); font-family: var(--font-sans); font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+    .filter-pill.active, .filter-pill:hover { background: var(--purple-smoky); border-color: var(--purple-smoky); color: #fff; }
+
+    .case-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .case-card { height: 100%; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 26px; box-shadow: var(--shadow-sm); cursor: pointer; position: relative; overflow: hidden; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .case-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: var(--card-accent, var(--pnw-evergreen)); }
+    .case-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .case-card.hidden { display: none; }
+    .case-card.featured { background: #FFFFFF; }
+    .case-card.featured h3 { font-size: 1.7rem; }
+    .featured-points { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+    .featured-points span { font-size:.82rem; font-weight:600; padding:7px 12px; border-radius:8px; background:#DCE8DF; color:#23483D; }
+    .case-tag { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; padding: 4px 10px; border-radius: 6px; background: var(--bg-muted); display: inline-block; margin-bottom: 12px; }
+    .case-card h3 { font-family: var(--font-serif); font-size: 1.38rem; margin: 0 0 8px; }
+    .case-card p { color: var(--ink-secondary); margin: 0; }
+
+    .resume-section { background: #FCFBF8; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+    .resume-layout { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 36px; }
+    .timeline-item { margin-bottom: 22px; padding-left: 16px; border-left: 3px solid var(--purple-smoky); }
+    .skills-box { background: var(--bg-stone); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 20px; margin-bottom: 16px; }
+    .chip-group { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill-chip { font-size: 0.82rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: var(--bg-surface); border: 1px solid var(--border-subtle); }
+
+    .backstage-card { margin-top:-18px; background: linear-gradient(145deg, #27202C 0%, #2E2438 40%, #1F342E 100%); color: #F8F5F0; border-radius: var(--radius-lg); padding: 28px; margin-bottom: 32px; }
+    .backstage-card a { color: #F4B966; text-decoration: underline; }
+    .eq-bars { display: flex; align-items: flex-end; gap: 4px; height: 20px; }
+    .eq-bars span { width: 4px; border-radius: 2px; }
+    .eq-bars span:nth-child(1) { height: 10px; background: #D98A2B; }
+    .eq-bars span:nth-child(2) { height: 18px; background: #246A73; }
+    .eq-bars span:nth-child(3) { height: 12px; background: #C2593F; }
+    .eq-bars span:nth-child(4) { height: 20px; background: #9F84AD; }
+
+    .gallery-toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    .swatch-drawer { display: none; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 20px; margin-bottom: 28px; }
+    .swatch-drawer.open { display: grid; }
+    .swatch-item { border: 1px solid var(--border-subtle); border-radius: 8px; padding: 12px; background: var(--bg-stone); cursor: pointer; text-align: center; }
+    .swatch-preview { width: 132px; height: 26px; margin: 0 auto 8px; }
+
+    .washi-tape { width: 136px; height: 28px; position: relative; opacity: 0.92; clip-path: polygon(0% 0%, 100% 0%, 97% 16%, 100% 33%, 97% 50%, 100% 67%, 97% 84%, 100% 100%, 0% 100%, 3% 84%, 0% 67%, 3% 50%, 0% 33%, 3% 16%); }
+    .washi-plaid { background-image: url('assets/washi-plaid.svg'); background-size: auto 100%; background-repeat: repeat-x; background-position: center; }
+    .washi-windowpane { background-color:#FAF6EE; background-image: linear-gradient(90deg, rgba(54,85,143,0.48) 1.5px, transparent 1.5px), linear-gradient(0deg, rgba(54,85,143,0.48) 1.5px, transparent 1.5px); background-size:20px 20px; }
+    .washi-check { background-color:#EFEBF2; background-image: repeating-linear-gradient(45deg, rgba(94,75,104,0.38) 0 8px, transparent 8px 16px), repeating-linear-gradient(-45deg, rgba(36,106,115,0.35) 0 8px, transparent 8px 16px); }
+    .washi-floral { background-image: url('assets/washi-floral.svg'); background-size: auto 100%; background-repeat: repeat-x; background-position: center; }
+    .washi-botanical { background-image: url('assets/washi-botanical.svg'); background-size: auto 100%; background-repeat: repeat-x; background-position: center; }
+    .washi-meadow { background-image: url('assets/washi-meadow.svg'); background-size: auto 100%; background-repeat: repeat-x; background-position: center; }
+    .washi-zigzag { background-color:#EEF3F4; background-image: linear-gradient(135deg, rgba(36,106,115,0.7) 25%, transparent 25%), linear-gradient(225deg, rgba(36,106,115,0.7) 25%, transparent 25%), linear-gradient(45deg, rgba(194,89,63,0.62) 25%, transparent 25%), linear-gradient(315deg, rgba(194,89,63,0.62) 25%, transparent 25%); background-position:8px 0, 8px 0, 0 0, 0 0; background-size:16px 16px; }
+    .washi-dots-classic { background-color:#EFEBF2; background-image: radial-gradient(circle, rgba(94,75,104,0.78) 2.3px, transparent 2.8px), radial-gradient(circle, rgba(35,72,61,0.7) 2.3px, transparent 2.8px); background-size:18px 18px; background-position:0 0, 9px 9px; }
+    .washi-stripes { background-image: repeating-linear-gradient(-45deg, rgba(217,138,43,0.75) 0 6px, rgba(248,243,232,0.92) 6px 10px, rgba(94,75,104,0.75) 10px 15px, rgba(248,243,232,0.92) 15px 19px); }
+    .washi-stripes-ticking { background-color:#F4F6F8; background-image: repeating-linear-gradient(90deg, transparent 0 2px, rgba(54,85,143,0.72) 2px 5px, transparent 5px 7px, rgba(194,89,63,0.55) 7px 9px, transparent 9px 14px); }
+    .washi-stripes-horizon { background-image: linear-gradient(180deg, rgba(35,72,61,0.8) 0 25%, rgba(36,106,115,0.78) 25% 50%, rgba(217,138,43,0.82) 50% 75%, rgba(107,73,123,0.8) 75% 100%); }
+    .washi-geo { background-color:#F6F3EC; background-image: linear-gradient(90deg, rgba(35,72,61,0.78) 8px, transparent 8px), radial-gradient(circle at 16px 7px, rgba(217,138,43,0.85) 2.2px, transparent 2.7px), radial-gradient(circle at 6px 19px, rgba(107,73,123,0.82) 2.2px, transparent 2.7px); background-size:24px 24px; }
+    .washi-geo-diamonds { background-color:#EFEBF2; background-image: linear-gradient(45deg, transparent 44%, rgba(94,75,104,0.65) 44% 56%, transparent 56%), linear-gradient(-45deg, transparent 44%, rgba(94,75,104,0.65) 44% 56%, transparent 56%), radial-gradient(circle, rgba(36,106,115,0.8) 2.2px, transparent 2.7px); background-size:22px 22px; }
+
+    .polaroid-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; padding-top: 12px; }
+    .polaroid-card { background: #fff; padding: 14px 14px 22px; border-radius: 4px; border: 1px solid #E5DFD3; box-shadow: var(--shadow-md); position: relative; transition: transform 0.25s ease; }
+    .polaroid-card:nth-child(odd) { transform: rotate(-1.4deg); }
+    .polaroid-card:nth-child(even) { transform: rotate(1.3deg); }
+    .polaroid-card:hover { transform: rotate(0deg) translateY(-6px); }
+    .polaroid-card .washi-tape { position: absolute; top: -14px; left: 50%; transform: translateX(-50%) rotate(-2deg); }
+    .polaroid-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+    .polaroid-caption { color:#4D5651; margin-top: 12px; text-align: center; line-height: 1.3; font-family: var(--font-caption); font-size: 1.95rem; font-weight: 400; } .hero h1 em { color:#6E8B7A; font-weight:350; } .resume-layout { grid-template-columns: 0.85fr 1.3fr; } .resume-left { padding-right: 8px; } .timeline-item { background:var(--bg-stone); border:1px solid var(--border-subtle); border-left:4px solid var(--purple-smoky); border-radius:12px; padding:16px 18px; } .connect-footer { background:#1E2B26; color:#F6F4EF; border-top:6px solid var(--purple-smoky); padding:44px 0 28px; } .connect-footer h2 { font-family:var(--font-serif); font-size:clamp(2rem,4vw,3rem); margin:0 0 14px; } .connect-footer p { color:#D8DED9; max-width:640px; } .connect-actions { display:flex; flex-wrap:wrap; gap:12px; margin:26px 0 44px; } .btn-cream { background:#F6F4EF; color:#1E2B26; } .btn-ghost-light { background:#7C6787; border-color:#7C6787; color:#fff; } .footer-row { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; border-top:1px solid rgba(246,244,239,.22); padding-top:22px; color:#B9C4BC; font-size:.9rem; }
+
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(23,27,25,0.62); display: none; align-items: center; justify-content: center; padding: 24px; z-index: 200; }
+    .modal-backdrop.open { display: flex; }
+    .modal-panel { background: var(--bg-surface); border-radius: var(--radius-lg); max-width: 620px; width: 100%; padding: 30px; position: relative; }
+    .modal-close { position: absolute; top: 18px; right: 18px; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--border-subtle); background: var(--bg-stone); font-size: 1.1rem; cursor: pointer; }
+
+    .site-footer { padding: 40px 0; border-top: 1px solid var(--border-subtle); text-align: center; color: var(--ink-muted); font-size: 0.9rem; }
+    @media (max-width: 900px) { .hero-grid, .case-grid, .resume-layout, .polaroid-grid { grid-template-columns: 1fr; } .hero-metrics { grid-template-columns: repeat(2, 1fr); } .nav-links { display: none; } }
+  
+    .washi-chevron { background-image: url('assets/washi-chevron.svg'); background-size: auto 100%; background-repeat: repeat-x; background-position: center; }
+    .washi-terrazzo { background-color:#F7F3EA; background-image: radial-gradient(ellipse at 7px 8px, rgba(194,89,63,0.82) 3.5px 2px, transparent 4px), radial-gradient(ellipse at 23px 9px, rgba(36,106,115,0.8) 4px 2.5px, transparent 4.5px), radial-gradient(ellipse at 14px 19px, rgba(107,73,123,0.82) 3.5px 2.5px, transparent 4px), radial-gradient(ellipse at 29px 21px, rgba(217,138,43,0.85) 3.5px 2px, transparent 4px); background-size:36px 28px; }
+    .washi-dots-confetti { background-color:#FAF6EE; background-image: radial-gradient(circle at 6px 7px, rgba(217,138,43,0.85) 2.5px, transparent 3px), radial-gradient(circle at 20px 6px, rgba(36,106,115,0.8) 2.2px, transparent 2.7px), radial-gradient(circle at 13px 15px, rgba(107,73,123,0.82) 2.6px, transparent 3.1px), radial-gradient(circle at 6px 22px, rgba(194,89,63,0.82) 2.1px, transparent 2.6px); background-size:28px 28px; }
+    @keyframes spin-vinyl { to { transform: rotate(360deg); } }
+    .vinyl-placeholder { display:flex; align-items:center; gap:18px; margin-top:20px; background:rgba(255,255,255,0.08); border:1px dashed rgba(246,244,239,0.4); border-radius:16px; padding:16px 20px; }
+    .vinyl-disc { width:84px; height:84px; flex:0 0 84px; border-radius:50%; background:repeating-radial-gradient(circle, #17141c 0 2px, #241e2e 2px 4px); position:relative; animation:spin-vinyl 6s linear infinite; box-shadow:0 6px 18px rgba(0,0,0,0.45); }
+    .vinyl-disc::after { content:''; position:absolute; inset:30px; border-radius:50%; background:var(--terracotta); }
+    .vinyl-disc::before { content:''; position:absolute; top:38px; left:38px; width:8px; height:8px; border-radius:50%; background:#F6F4EF; z-index:2; }
+      .washi-purple-lattice { background-image: url('assets/washi-purple-lattice.svg'); background-size: auto 100%; background-repeat: repeat-x; background-position: center; }
+  .timeline-scroll { height:100%; max-height:1040px; overflow-y:auto; padding:4px 14px 4px 36px; margin-left:6px; position:relative; scrollbar-width:thin; background-image:linear-gradient(#C9BBA6,#C9BBA6); background-size:2px 100%; background-position:2px 0; background-repeat:no-repeat; }
+    .timeline-card { position:relative; background:#fff; border:1px solid var(--border-subtle); border-radius:14px; padding:20px 22px; margin-bottom:16px; box-shadow:var(--shadow-sm); }
+    .timeline-card::before { content:''; position:absolute; left:-40px; top:50%; transform:translateY(-50%); width:12px; height:12px; border-radius:50%; background:var(--terracotta); border:2px solid #FCFBF8; }
+    .timeline-card h4 { font-family:var(--font-serif); margin:8px 0 2px; font-size:1.18rem; color:#1F2421; }
+    .timeline-meta { display:flex; justify-content:space-between; color:#23483D; font-weight:700; letter-spacing:.06em; text-transform:uppercase; font-size:.78rem; }
+    .timeline-org { color:var(--ink-secondary); margin:0 0 10px; font-size:.88rem; font-weight:700; }
+    .timeline-card ul { font-size:.9rem; margin-left:10px; line-height:1.65; }
+    .timeline-card li { margin-bottom:8px; }
+  </style>
+<style>.modal-panel{max-height:86vh!important;overflow-y:auto!important;}
+  #modalBody{white-space:pre-line;}
+  @media (prefers-reduced-motion: reduce) {
+    .kexp-dial-glass, .kexp-amp.is-on .kexp-dial-glass, .kexp-amp.is-on .kexp-needle-hum,
+    .kexp-amp.is-on .kexp-jewel-onair, .kexp-amp.is-on.is-locked .kexp-jewel-stereo,
+    .kexp-amp.is-on.is-locked .kexp-vu-needle, .kexp-amp.is-on.is-locked .kexp-eq span,
+    .kexp-amp.is-on.is-locked .kexp-station-glow, .kexp-amp.is-on:not(.is-locked) #kexp-btn-tune { animation:none !important; }
+    #kexp-needle-pos, .kexp-knob-tick { transition:none; }
+    .kexp-amp.is-on.is-locked .kexp-vu-needle { transform:rotate(8deg); }
+    .kexp-amp.is-on.is-locked .kexp-eq span { transform:scaleY(.6); }
+  }
+  .testimonial-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+  .testimonial-card{background:#fff;border:1px solid var(--border-subtle);border-left:4px solid #246A73;border-radius:14px;padding:22px 24px;box-shadow:var(--shadow-sm);margin:0;}
+  h1,h2,h3,h4,h5,h6{font-weight:600;}
+  .testimonial-card blockquote{font-weight:600;font-family:var(--font-serif);font-size:1.08rem;line-height:1.55;color:var(--ink-primary);margin:0 0 14px;}
+  .testimonial-card{cursor:pointer;transition:transform .2s ease,box-shadow .2s ease;}
+  .testimonial-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);}
+  .testimonial-card:focus-visible{outline:3px solid var(--purple-smoky);outline-offset:3px;}
+  .testimonial-card figcaption{font-size:.8rem;font-style:normal;color:#66706A;}
+  .rec-role{display:block;font-size:.85rem;color:#66706A;margin:0 0 14px;}
+  .testimonial-card figcaption strong{display:block;font-size:.95rem;color:var(--pnw-evergreen);}
+  @media (max-width:900px){.testimonial-grid{grid-template-columns:1fr;}}
+</style>
+<style>
+/* WIP: kexp_vintage_radio.html (complete file) */
+
+
+    .kexp-amp-wrap {
+      width: 100%;
+      max-width: 720px;
+      margin: 18px auto 6px;
+      font-family: 'Quicksand', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    /* Subtle top carry-handle silhouette */
+    .kexp-handle {
+      width: 168px;
+      height: 15px;
+      margin: 0 auto -3px;
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+    .kexp-handle-strap {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      top: 0;
+      height: 13px;
+      border: 5px solid #1E1922;
+      border-bottom: 0;
+      border-radius: 10px 10px 0 0;
+      box-shadow:
+        inset 0 2px 2px rgba(255, 240, 215, 0.16),
+        0 3px 6px rgba(0, 0, 0, 0.45);
+    }
+    .kexp-handle-cap {
+      width: 24px;
+      height: 9px;
+      border-radius: 4px 4px 2px 2px;
+      background: linear-gradient(180deg, #E2B066 0%, #C47D2B 55%, #7E4E16 100%);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.55);
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Outer leather-wrapped Marshall mini amp cabinet */
+    .kexp-amp {
+      position: relative;
+      border-radius: 16px;
+      padding: 13px;
+      background-color: #1F2421;
+      background-image:
+        radial-gradient(rgba(255, 248, 232, 0.065) 1px, transparent 1.15px),
+        radial-gradient(rgba(0, 0, 0, 0.34) 1px, transparent 1.25px),
+        linear-gradient(145deg, #2B2331 0%, #231D27 48%, #1C211E 100%);
+      background-size: 6px 6px, 5px 5px, 100% 100%;
+      background-position: 0 0, 2px 3px, 0 0;
+      border: 2px solid #141117;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 244, 224, 0.16),
+        inset 0 -3px 8px rgba(0, 0, 0, 0.55),
+        0 18px 34px rgba(0, 0, 0, 0.46),
+        0 2px 6px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+    }
+
+    /* Brass corner guards with domed screws */
+    .kexp-corner {
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      z-index: 6;
+      pointer-events: none;
+      background: linear-gradient(135deg, #F0C982 0%, #C47D2B 52%, #7D4D15 100%);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
+    }
+    .kexp-corner::after {
+      content: "";
+      position: absolute;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #FCE6BA 0%, #9E631E 68%, #4E2F0A 100%);
+      box-shadow: 0 1px 1px rgba(0, 0, 0, 0.5);
+    }
+    .kexp-corner.tl { top: 0; left: 0; border-radius: 14px 0 12px 0; }
+    .kexp-corner.tl::after { top: 6px; left: 6px; }
+    .kexp-corner.tr { top: 0; right: 0; border-radius: 0 14px 0 12px; }
+    .kexp-corner.tr::after { top: 6px; right: 6px; }
+    .kexp-corner.bl { bottom: 0; left: 0; border-radius: 0 12px 0 14px; }
+    .kexp-corner.bl::after { bottom: 6px; left: 6px; }
+    .kexp-corner.br { bottom: 0; right: 0; border-radius: 12px 0 14px 0; }
+    .kexp-corner.br::after { bottom: 6px; right: 6px; }
+
+    /* Inner toasted-amber brass piping frame */
+    .kexp-piping {
+      border: 2px solid #C47D2B;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #1B181E;
+      box-shadow:
+        0 0 0 1px rgba(246, 214, 152, 0.25),
+        inset 0 2px 6px rgba(0, 0, 0, 0.65);
+    }
+
+    /* Upper faceplate housing dial + knobs */
+    .kexp-faceplate {
+      padding: 14px 16px 13px;
+      background:
+        linear-gradient(180deg, rgba(244, 185, 102, 0.08) 0%, rgba(0, 0, 0, 0.06) 100%),
+        linear-gradient(135deg, #2D2533 0%, #241F29 55%, #1E2421 100%);
+      border-bottom: 2px solid #C47D2B;
+      box-shadow: inset 0 -1px 0 rgba(255, 224, 168, 0.22);
+    }
+
+    /* Top control row: ON AIR / STEREO lamps + callsign + Bat Switch */
+    .kexp-topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .kexp-lamps {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .kexp-lamp-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #E7DCC8;
+    }
+
+    .kexp-jewel {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      position: relative;
+      border: 1.5px solid #A87B3B;
+      filter: brightness(0.35) saturate(0.4);
+      transition: filter 0.3s ease, box-shadow 0.3s ease;
+    }
+    .kexp-jewel-onair {
+      background: radial-gradient(circle at 35% 32%, #FFCEBE 0%, #C2593F 48%, #6D2618 100%);
+    }
+    .kexp-jewel-stereo {
+      background: radial-gradient(circle at 35% 32%, #FFF0C4 0%, #C47D2B 52%, #6B3F0E 100%);
+    }
+
+    /* Active lamp states */
+    .kexp-amp.is-on .kexp-jewel-onair {
+      animation: kexp-pulse-terracotta 2.6s ease-in-out infinite;
+    }
+    .kexp-amp.is-on.is-locked .kexp-jewel-stereo {
+      animation: kexp-pulse-amber 3.2s ease-in-out infinite;
+    }
+
+    .kexp-right-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .kexp-dial-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: #D7C6A8;
+    }
+    .kexp-freq-readout {
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: #171419;
+      border: 1px solid rgba(196, 125, 43, 0.55);
+      color: #F6F4EF;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.08em;
+    }
+    .kexp-freq-readout strong {
+      color: #F4B966;
+    }
+
+    /* Marshall Bat-Style Brass Toggle Switch */
+    .kexp-power-unit {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .kexp-power-label {
+      font-size: 0.61rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #F4B966;
+    }
+    .kexp-bat-switch {
+      width: 24px;
+      height: 36px;
+      padding: 0;
+      border-radius: 5px;
+      background: linear-gradient(180deg, #161218 0%, #2B242E 100%);
+      border: 1.5px solid #C47D2B;
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.85), 0 1px 2px rgba(0, 0, 0, 0.6);
+      cursor: pointer;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: box-shadow 0.25s ease;
+    }
+    .kexp-bat-switch:hover {
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.85), 0 0 10px rgba(244, 185, 102, 0.55);
+    }
+    /* Hex nut collar */
+    .kexp-bat-switch::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #F5D89B 20%, #B87424 85%);
+      border: 1px solid #4E2F0A;
+    }
+    /* Bat lever */
+    .kexp-bat-lever {
+      position: absolute;
+      width: 6px;
+      height: 18px;
+      border-radius: 3px 3px 2px 2px;
+      background: linear-gradient(90deg, #9B5F18 0%, #F7DC9E 45%, #B87424 100%);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.75);
+      transform-origin: center 14px;
+      transform: translateY(-5px) rotate(150deg); /* Down = OFF */
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .kexp-amp.is-on .kexp-bat-lever {
+      transform: translateY(-5px) rotate(0deg); /* Up = ON */
+    }
+
+    /* Warm vintage backlit glass tuner dial window */
+    .kexp-dial-bezel {
+      position: relative;
+      border-radius: 8px;
+      padding: 4px;
+      background: linear-gradient(180deg, #171319 0%, #2B242B 50%, #141115 100%);
+      border: 1.5px solid #9D6928;
+      box-shadow:
+        inset 0 2px 6px rgba(0, 0, 0, 0.8),
+        0 1px 0 rgba(255, 224, 170, 0.2);
+    }
+
+    /* Standby Warm-Up Glow (Inviting visitors to flip the switch) */
+    .kexp-dial-glass {
+      position: relative;
+      border-radius: 5px;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse 42% 120% at 50% 50%, rgba(255, 195, 110, 0.42) 0%, rgba(215, 198, 168, 0.85) 70%, #C7B89E 100%);
+      box-shadow:
+        inset 0 4px 14px rgba(48, 30, 12, 0.45),
+        inset 0 0 18px rgba(244, 165, 55, 0.35);
+      animation: kexp-standby-warmup 3.8s ease-in-out infinite;
+      transition: background 0.6s ease, box-shadow 0.6s ease;
+    }
+
+    /* Full Tube Glow when Powered ON */
+    .kexp-amp.is-on .kexp-dial-glass {
+      background:
+        radial-gradient(ellipse 38% 120% at 15% 50%, rgba(255, 232, 182, 0.95) 0%, rgba(250, 246, 238, 0.55) 55%, transparent 100%),
+        radial-gradient(ellipse 36% 110% at 88% 50%, rgba(246, 220, 168, 0.78) 0%, transparent 72%),
+        linear-gradient(180deg, #FAF6EE 0%, #F6F4EF 52%, #EAE2D2 100%);
+      box-shadow:
+        inset 0 4px 12px rgba(64, 42, 20, 0.24),
+        inset 0 -3px 8px rgba(64, 42, 20, 0.16),
+        0 0 16px rgba(244, 185, 102, 0.38);
+      animation: kexp-dial-flicker 5.5s ease-in-out infinite;
+    }
+
+    .kexp-dial-glass::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.46) 0%,
+        rgba(255, 255, 255, 0.08) 38%,
+        rgba(255, 255, 255, 0) 44%,
+        rgba(196, 125, 43, 0.07) 100%
+      );
+    }
+
+    .kexp-dial-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 600 / 92;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Smooth needle movement controlled via JS transform */
+    #kexp-needle-pos {
+      transform: translateX(90.56px);
+      transition: transform 0.55s cubic-bezier(0.22, 0.85, 0.32, 1);
+    }
+    .kexp-amp.is-on .kexp-needle-hum {
+      animation: kexp-micro-hum 2.8s ease-in-out infinite;
+    }
+    .kexp-station-glow {
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+    .kexp-amp.is-on.is-locked .kexp-station-glow {
+      animation: kexp-station-pulse 2.6s ease-in-out infinite;
+    }
+
+    /* Control knobs row + mini VU meter */
+    .kexp-controls-row {
+      margin-top: 13px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .kexp-knobs {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      max-width: 390px;
+    }
+
+    .kexp-knob-unit {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      min-width: 56px;
+    }
+
+    /* Interactive Button Knobs */
+    .kexp-knob {
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      position: relative;
+      cursor: pointer;
+      background:
+        repeating-conic-gradient(
+          from 0deg,
+          #352C36 0deg 6deg,
+          #1B161C 6deg 12deg
+        );
+      box-shadow:
+        0 4px 8px rgba(0, 0, 0, 0.62),
+        0 1px 0 rgba(255, 232, 185, 0.22),
+        inset 0 0 0 1px #0D0A0E;
+      display: grid;
+      place-items: center;
+      transition: transform 0.12s ease, box-shadow 0.2s ease;
+    }
+    .kexp-knob:hover {
+      box-shadow:
+        0 4px 10px rgba(0, 0, 0, 0.7),
+        0 0 10px rgba(244, 185, 102, 0.45),
+        inset 0 0 0 1px #C47D2B;
+    }
+    .kexp-knob:active {
+      transform: scale(0.95);
+    }
+
+    .kexp-knob::before {
+      content: "";
+      width: 31px;
+      height: 31px;
+      border-radius: 50%;
+      background:
+        conic-gradient(
+          from 25deg,
+          #D7A455 0deg,
+          #F5D89B 55deg,
+          #B87424 125deg,
+          #E9C174 205deg,
+          #9B5F18 280deg,
+          #D7A455 360deg
+        );
+      box-shadow:
+        inset 0 1px 2px rgba(255, 248, 224, 0.72),
+        inset 0 -2px 3px rgba(72, 42, 10, 0.55),
+        0 0 0 1.5px #1E181F;
+    }
+
+    .kexp-knob-tick {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      transition: transform 0.28s cubic-bezier(0.22, 0.85, 0.32, 1);
+    }
+    .kexp-knob-tick::after {
+      content: "";
+      position: absolute;
+      top: 5px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 2.5px;
+      height: 9px;
+      border-radius: 2px;
+      background: #1F2421;
+      box-shadow: 0 0 1px rgba(255, 240, 200, 0.65);
+    }
+
+    #kexp-tick-vol { transform: rotate(28deg); }
+    #kexp-tick-bass { transform: rotate(0deg); }
+    #kexp-tick-treble { transform: rotate(46deg); }
+    #kexp-tick-tune { transform: rotate(-38deg); }
+
+    .kexp-knob-label {
+      font-size: 0.61rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #D7C6A8;
+      line-height: 1;
+    }
+
+    /* Mini backlit analog VU meter */
+    .kexp-vu-box {
+      width: 118px;
+      padding: 4px;
+      border-radius: 7px;
+      background: linear-gradient(180deg, #171319 0%, #2C242D 100%);
+      border: 1.5px solid #9D6928;
+      box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.8);
+    }
+    .kexp-vu-window {
+      border-radius: 4px;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 95%, #D9C8A9 0%, #C7B89E 75%);
+      position: relative;
+      transition: background 0.5s ease;
+    }
+    .kexp-amp.is-on .kexp-vu-window {
+      background: radial-gradient(circle at 50% 95%, #FFE7B6 0%, #F6F4EF 65%, #E7DCC8 100%);
+    }
+    .kexp-vu-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 110 / 50;
+    }
+    .kexp-vu-needle {
+      transform-origin: 55px 52px;
+      transform: rotate(-32deg); /* Resting far left when OFF */
+      transition: transform 0.4s ease;
+    }
+    .kexp-amp.is-on.is-locked .kexp-vu-needle {
+      animation: kexp-vu-bounce 3.1s ease-in-out infinite;
+    }
+    .kexp-amp.is-on:not(.is-locked) .kexp-vu-needle {
+      transform: rotate(-22deg); /* Low static jitter */
+    }
+
+    /* Lower woven charcoal/cream speaker grille cloth panel */
+    .kexp-grille {
+      position: relative;
+      min-height: 82px;
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background-color: #1F2421;
+      background-image:
+        repeating-linear-gradient(
+          0deg,
+          rgba(236, 232, 223, 0.14) 0px,
+          rgba(236, 232, 223, 0.14) 1px,
+          transparent 1px,
+          transparent 4px
+        ),
+        repeating-linear-gradient(
+          90deg,
+          rgba(236, 232, 223, 0.12) 0px,
+          rgba(236, 232, 223, 0.12) 1px,
+          rgba(31, 36, 33, 0.65) 1px,
+          rgba(31, 36, 33, 0.65) 4px
+        ),
+        repeating-linear-gradient(
+          45deg,
+          rgba(196, 125, 43, 0.08) 0px,
+          rgba(196, 125, 43, 0.08) 2px,
+          transparent 2px,
+          transparent 6px
+        );
+      box-shadow: inset 0 6px 14px rgba(0, 0, 0, 0.55);
+    }
+
+    /* Subtle vintage PNW evergreen badge */
+    .kexp-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 6px;
+      background: linear-gradient(180deg, #2B574A 0%, #23483D 100%);
+      border: 1.5px solid #C47D2B;
+      color: #F6F4EF;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      box-shadow:
+        0 4px 10px rgba(0, 0, 0, 0.52),
+        inset 0 1px 0 rgba(255, 240, 210, 0.28);
+    }
+    .kexp-badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #F4B966;
+      box-shadow: 0 0 6px rgba(244, 185, 102, 0.85);
+    }
+
+    /* Compact palette-synced bouncing equalizer bars */
+    .kexp-eq {
+      display: flex;
+      align-items: flex-end;
+      gap: 5px;
+      height: 28px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(23, 20, 25, 0.72);
+      border: 1px solid rgba(196, 125, 43, 0.45);
+      box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.65);
+    }
+    .kexp-eq span {
+      width: 5px;
+      height: 20px;
+      border-radius: 2px 2px 1px 1px;
+      transform-origin: bottom center;
+      transform: scaleY(0.18);
+      transition: transform 0.3s ease;
+    }
+    .kexp-amp.is-on.is-locked .kexp-eq span {
+      animation: kexp-eq-bounce 1.2s ease-in-out infinite;
+    }
+    .kexp-eq span:nth-child(1) { background: #C47D2B; animation-duration: 1.05s; animation-delay: -0.15s; }
+    .kexp-eq span:nth-child(2) { background: #246A73; animation-duration: 0.88s; animation-delay: -0.45s; }
+    .kexp-eq span:nth-child(3) { background: #C2593F; animation-duration: 1.18s; animation-delay: -0.25s; }
+    .kexp-eq span:nth-child(4) { background: #5E4B68; animation-duration: 0.94s; animation-delay: -0.60s; }
+    .kexp-eq span:nth-child(5) { background: #7C6787; animation-duration: 1.12s; animation-delay: -0.32s; }
+    .kexp-eq span:nth-child(6) { background: #246A73; animation-duration: 0.96s; animation-delay: -0.50s; }
+    .kexp-eq span:nth-child(7) { background: #C47D2B; animation-duration: 1.24s; animation-delay: -0.08s; }
+
+    .kexp-crest {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      white-space: nowrap;
+      pointer-events: none;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      font-style: italic;
+      color: #F6F4EF;
+      letter-spacing: 0.03em;
+      text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.8),
+        0 0 10px rgba(196, 125, 43, 0.35);
+      user-select: none;
+    }
+
+    /* Animations */
+    @keyframes kexp-standby-warmup {
+      0%, 100% {
+        box-shadow: inset 0 4px 14px rgba(48, 30, 12, 0.45), inset 0 0 14px rgba(244, 165, 55, 0.25);
+        filter: brightness(0.86);
+      }
+      50% {
+        box-shadow: inset 0 4px 14px rgba(48, 30, 12, 0.35), inset 0 0 26px rgba(255, 185, 70, 0.62);
+        filter: brightness(0.98);
+      }
+    }
+    @keyframes kexp-micro-hum {
+      0%, 100% { transform: translateX(0px); }
+      25%      { transform: translateX(0.55px); }
+      55%      { transform: translateX(-0.45px); }
+      80%      { transform: translateX(0.35px); }
+    }
+    @keyframes kexp-pulse-terracotta {
+      0%, 100% {
+        box-shadow: 0 0 6px rgba(194, 89, 63, 0.65), 0 0 12px rgba(194, 89, 63, 0.35);
+        filter: brightness(0.95);
+      }
+      50% {
+        box-shadow: 0 0 10px rgba(194, 89, 63, 1), 0 0 22px rgba(196, 125, 43, 0.72);
+        filter: brightness(1.22);
+      }
+    }
+    @keyframes kexp-pulse-amber {
+      0%, 100% {
+        box-shadow: 0 0 6px rgba(196, 125, 43, 0.58), 0 0 12px rgba(196, 125, 43, 0.25);
+        filter: brightness(0.95);
+      }
+      50% {
+        box-shadow: 0 0 10px rgba(244, 185, 102, 0.95), 0 0 18px rgba(196, 125, 43, 0.6);
+        filter: brightness(1.18);
+      }
+    }
+    @keyframes kexp-dial-flicker {
+      0%, 100% { filter: brightness(1) saturate(1); }
+      18%      { filter: brightness(0.985) saturate(0.99); }
+      37%      { filter: brightness(1.02) saturate(1.02); }
+      52%      { filter: brightness(0.99); }
+      71%      { filter: brightness(1.025) saturate(1.03); }
+      88%      { filter: brightness(0.992); }
+    }
+    @keyframes kexp-station-pulse {
+      0%, 100% { opacity: 0.22; }
+      50%      { opacity: 0.48; }
+    }
+    @keyframes kexp-vu-bounce {
+      0%   { transform: rotate(-16deg); }
+      14%  { transform: rotate(12deg); }
+      26%  { transform: rotate(-4deg); }
+      41%  { transform: rotate(22deg); }
+      53%  { transform: rotate(6deg); }
+      68%  { transform: rotate(16deg); }
+      82%  { transform: rotate(-6deg); }
+      100% { transform: rotate(-16deg); }
+    }
+    @keyframes kexp-eq-bounce {
+      0%, 100% { transform: scaleY(0.28); }
+      45%      { transform: scaleY(1); }
+      72%      { transform: scaleY(0.55); }
+    }
+
+    @media (max-width: 350px) {
+      .kexp-knob { transform: scale(0.86); }
+      .kexp-knob-label { font-size: 0.55rem; letter-spacing: 0.02em; }
+    }
+    @media (max-width: 580px) {
+      .kexp-controls-row {
+        grid-template-columns: 1fr;
+        justify-items: center;
+      }
+      .kexp-knobs {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 4px;
+        justify-items: center;
+      }
+      .kexp-grille {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+      }
+      .kexp-crest {
+        position: static;
+        transform: none;
+      }
+      .kexp-faceplate {
+        padding: 12px 12px 11px;
+      }
+    }
+  
+</style>
+
+<style>
+  /* Quiet invitation: switch halo + lever wiggle until first power-on */
+  @keyframes kexp-invite-halo { 0%,100%{box-shadow:inset 0 2px 4px rgba(0,0,0,.85),0 0 0 0 rgba(244,185,102,0)} 50%{box-shadow:inset 0 2px 4px rgba(0,0,0,.85),0 0 14px 3px rgba(244,185,102,.55)} }
+  @keyframes kexp-invite-wiggle { 0%,86%,100%{transform:translateY(-5px) rotate(150deg)} 90%{transform:translateY(-5px) rotate(138deg)} 94%{transform:translateY(-5px) rotate(158deg)} }
+  @keyframes kexp-invite-label { 0%,100%{opacity:.75} 50%{opacity:1;text-shadow:0 0 8px rgba(244,185,102,.8)} }
+  .kexp-amp.kexp-invite .kexp-bat-switch { animation:kexp-invite-halo 2.6s ease-in-out infinite; }
+  .kexp-amp.kexp-invite .kexp-bat-lever { animation:kexp-invite-wiggle 4.5s ease-in-out infinite; }
+  .kexp-amp.kexp-invite .kexp-power-label { animation:kexp-invite-label 2.6s ease-in-out infinite; }
+  .kexp-knob { transition:transform .35s cubic-bezier(.34,1.56,.64,1), filter .2s ease; }
+  .kexp-knob:hover { filter:brightness(1.18); }
+</style>
+
+<style>
+  /* Brass push button (replaces bat switch in WIP) */
+  .kexp-push-button { width:34px;height:34px;padding:0;border-radius:50%;cursor:pointer;position:relative;
+    border:2px solid #7D4D15;
+    background:radial-gradient(circle at 35% 30%, #F7DC9E 0%, #E2B066 34%, #C47D2B 62%, #8A5518 100%);
+    box-shadow:0 3px 7px rgba(0,0,0,.65), inset 0 2px 3px rgba(255,244,214,.85), inset 0 -3px 5px rgba(78,47,10,.65);
+    transition:transform .12s ease, box-shadow .2s ease, filter .2s ease; }
+  .kexp-push-button::before { content:"";position:absolute;inset:-6px;border-radius:50%;
+    border:1.5px solid rgba(196,125,43,.75);background:radial-gradient(circle, transparent 62%, rgba(22,18,24,.55) 100%);pointer-events:none; }
+  .kexp-push-button:hover { filter:brightness(1.1); }
+  .kexp-push-button:active { transform:translateY(2px) scale(.96); }
+  .kexp-push-button:focus-visible { outline:2px solid #F4B966;outline-offset:5px; }
+  .kexp-push-jewel { position:absolute;left:50%;top:50%;width:9px;height:9px;border-radius:50%;
+    transform:translate(-50%,-50%);border:1px solid rgba(78,47,10,.8);
+    background:radial-gradient(circle at 35% 32%, #FFE9C4 0%, #C47D2B 55%, #6B3F0E 100%);
+    filter:brightness(.55) saturate(.6);transition:filter .3s ease, box-shadow .3s ease; }
+  .kexp-amp.is-on .kexp-push-button { transform:translateY(1px);
+    box-shadow:0 1px 4px rgba(0,0,0,.65), inset 0 2px 6px rgba(78,47,10,.75), inset 0 -1px 2px rgba(255,244,214,.5), 0 0 14px rgba(244,185,102,.45); }
+  .kexp-amp.is-on .kexp-push-jewel { filter:none;box-shadow:0 0 10px 3px rgba(244,185,102,.85); }
+  @keyframes kexp-invite-press { 0%,88%,100%{transform:translateY(0) scale(1)} 92%{transform:translateY(2px) scale(.95)} 96%{transform:translateY(0) scale(1)} }
+  .kexp-amp.kexp-invite .kexp-push-button { animation:kexp-invite-halo 2.6s ease-in-out infinite, kexp-invite-press 4.5s ease-in-out infinite; }
+</style>
+
+<style>
+  /* Real push button: black escutcheon plate, brass bezel rings, concave cap */
+  .kexp-power-unit { flex-direction:column;gap:2px;padding:5px 10px 4px;border-radius:6px;position:relative;
+    background:linear-gradient(160deg,#221C26 0%,#141117 55%,#1C171F 100%);
+    border:1px solid rgba(196,125,43,.65);
+    box-shadow:inset 0 1px 0 rgba(255,240,215,.14), inset 0 0 12px rgba(0,0,0,.75), 0 2px 6px rgba(0,0,0,.5); }
+  .kexp-power-label { font-size:.58rem;letter-spacing:.22em;color:#E8D9B8; }
+  .kexp-push-label { position:absolute;right:5px;top:50%;transform:translateY(-50%);
+    font-size:.5rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#C9B48A; }
+  .kexp-push-button { width:38px;height:38px;border:none;background:transparent;box-shadow:none; }
+  .kexp-push-button::before { content:none; }
+  .kexp-push-bezel { position:absolute;inset:0;border-radius:50%;display:block;
+    background:conic-gradient(from 210deg,#8A5518,#F0C982 18%,#B87424 38%,#6B3F0E 55%,#E2B066 78%,#8A5518);
+    box-shadow:0 3px 8px rgba(0,0,0,.7), inset 0 1px 2px rgba(255,244,214,.9), inset 0 -2px 4px rgba(62,36,8,.8);
+    transition:transform .12s ease, box-shadow .2s ease; }
+  .kexp-push-bezel::before { content:"";position:absolute;inset:4px;border-radius:50%;
+    background:conic-gradient(from 30deg,#6B3F0E,#C47D2B 25%,#7D4D15 50%,#E8C078 75%,#6B3F0E);
+    box-shadow:inset 0 2px 5px rgba(0,0,0,.75), inset 0 -1px 2px rgba(255,240,215,.55); }
+  .kexp-push-cap { position:absolute;inset:8px;border-radius:50%;display:block;
+    background:radial-gradient(circle at 50% 42%, #4A3A28 0%, #2E2418 52%, #171208 88%);
+    box-shadow:inset 0 4px 8px rgba(0,0,0,.9), inset 0 -2px 3px rgba(232,192,120,.35), 0 1px 2px rgba(0,0,0,.6);
+    transition:box-shadow .25s ease, background .25s ease; }
+  .kexp-push-button:hover .kexp-push-bezel { filter:brightness(1.1); }
+  .kexp-push-button:active .kexp-push-bezel { transform:translateY(2px) scale(.97); }
+  .kexp-amp.is-on .kexp-push-bezel { transform:translateY(1px);
+    box-shadow:0 1px 5px rgba(0,0,0,.7), inset 0 1px 2px rgba(255,244,214,.7), 0 0 16px rgba(244,185,102,.5); }
+  .kexp-amp.is-on .kexp-push-cap {
+    background:radial-gradient(circle at 50% 45%, #8A5A20 0%, #4A3418 55%, #1E1408 90%);
+    box-shadow:inset 0 3px 7px rgba(0,0,0,.85), inset 0 0 12px rgba(244,185,102,.55), 0 0 10px rgba(244,185,102,.35); }
+  .kexp-amp.kexp-invite .kexp-push-button { animation:kexp-invite-press 4.5s ease-in-out infinite; }
+  .kexp-amp.kexp-invite .kexp-push-bezel { animation:kexp-invite-halo 2.6s ease-in-out infinite; }
+</style>
+
+<style>
+  /* Fixed plate, PUSH ME under button, jewel glow, badge link */
+  .kexp-power-unit { width:78px;box-sizing:border-box;align-items:center; }
+  .kexp-push-label { position:static;transform:none;font-size:.52rem;letter-spacing:.2em;color:#C9B48A;margin-top:1px; }
+  .kexp-push-cap { display:block; }
+  .kexp-push-jewel { left:50%;top:50%;width:8px;height:8px; }
+  .kexp-amp.is-on .kexp-push-jewel { filter:none;box-shadow:0 0 10px 3px rgba(244,185,102,.9); }
+  a.kexp-badge { cursor:pointer;transition:filter .2s ease, box-shadow .2s ease; }
+  a.kexp-badge:hover { filter:brightness(1.15);box-shadow:0 0 14px rgba(244,185,102,.35); }
+  a.kexp-badge:focus-visible { outline:2px solid #F4B966;outline-offset:3px; }
+</style>
+
+<style>
+  /* Badge: white text + logo mark; compact power plate (de-swell) */
+  a.kexp-badge { color:#FFFFFF !important; }
+  a.kexp-badge span { color:#FFFFFF !important; }
+  .kexp-badge-logo { width:28px;height:28px;border-radius:7px;object-fit:cover;flex:none;
+    border:1px solid rgba(244,185,102,.55);box-shadow:0 1px 4px rgba(0,0,0,.5); }
+  .kexp-power-unit { width:70px;padding:3px 8px 2px;gap:0; }
+  .kexp-power-label { font-size:.52rem;line-height:1.15; }
+  .kexp-push-button { width:29px;height:29px; }
+  .kexp-push-label { font-size:.48rem;line-height:1.15;margin-top:0; }
+  .kexp-topbar { align-items:center; }
+</style>
+
+<style>
+  /* Button seats by glow/shadow only — no downward travel into PUSH ME */
+  .kexp-amp.is-on .kexp-push-bezel { transform:none; }
+  .kexp-push-button:active .kexp-push-bezel { transform:scale(.96); }
+  .kexp-push-label { margin-top:3px; }
+</style>
+
+<style>
+  /* Transparent logo sits directly on green badge; badge height unchanged */
+  .kexp-badge-logo { width:auto;height:24px;border:none;border-radius:0;box-shadow:none;object-fit:contain; }
+</style>
+
+<style>
+  /* Easter egg: teal highlight + tag only when powered & locked on 90.3 */
+  .kexp-station-tag { opacity:0;transition:opacity .6s ease; }
+  .kexp-amp.is-on.is-locked .kexp-station-tag { opacity:1; }
+  .kexp-amp:not(.is-on) .kexp-station-glow, .kexp-amp:not(.is-locked) .kexp-station-glow { opacity:0 !important;animation:none !important; }
+  /* Tuning knob hint: hover glow + gentle pulse while in static */
+  #kexp-btn-tune:hover { filter:brightness(1.22); }
+  @keyframes kexp-tune-hint { 0%,100%{box-shadow:0 0 0 0 rgba(36,106,115,0)} 50%{box-shadow:0 0 12px 3px rgba(36,106,115,.55)} }
+  .kexp-amp.is-on:not(.is-locked) #kexp-btn-tune { animation:kexp-tune-hint 2.4s ease-in-out infinite;border-radius:50%; }
+  /* Badge a hair smaller + subtle breathing glow */
+  a.kexp-badge { padding:6px 12px !important;font-size:.78rem !important;animation:kexp-badge-glow 3.4s ease-in-out infinite; }
+  @keyframes kexp-badge-glow { 0%,100%{box-shadow:0 0 0 rgba(244,185,102,0)} 50%{box-shadow:0 0 13px rgba(244,185,102,.38)} }
+  .kexp-badge-logo { height:20px; }
+</style>
+
+<style>
+  /* Steve-proofing + grille balance: obvious off-state invitation, stronger badge, wider random EQ */
+  @keyframes kexp-off-jewel-pulse {
+    0%, 100% { filter:brightness(.42) saturate(.55); box-shadow:0 0 0 0 rgba(244,185,102,0); }
+    50% { filter:brightness(1.28) saturate(1.15); box-shadow:0 0 11px 3px rgba(244,185,102,.82), 0 0 20px 6px rgba(244,185,102,.28); }
+  }
+  @keyframes kexp-off-bezel-pulse {
+    0%, 100% { box-shadow:0 3px 8px rgba(0,0,0,.7), inset 0 1px 2px rgba(255,244,214,.9), inset 0 -2px 4px rgba(62,36,8,.8), 0 0 0 0 rgba(244,185,102,0); }
+    50% { box-shadow:0 3px 8px rgba(0,0,0,.7), inset 0 1px 2px rgba(255,244,214,.95), inset 0 -2px 4px rgba(62,36,8,.8), 0 0 15px 3px rgba(244,185,102,.58); }
+  }
+  @keyframes kexp-off-cap-pulse {
+    0%, 100% { box-shadow:inset 0 4px 8px rgba(0,0,0,.9), inset 0 -2px 3px rgba(232,192,120,.35), 0 1px 2px rgba(0,0,0,.6); }
+    50% { box-shadow:inset 0 4px 8px rgba(0,0,0,.82), inset 0 0 11px rgba(244,185,102,.56), inset 0 -2px 3px rgba(255,233,196,.55), 0 0 8px rgba(244,185,102,.32); }
+  }
+  @keyframes kexp-off-label-pulse {
+    0%, 100% { opacity:.72; text-shadow:0 0 0 rgba(244,185,102,0); }
+    50% { opacity:1; text-shadow:0 0 8px rgba(244,185,102,.8); }
+  }
+  @keyframes kexp-invite-press { 0%,88%,100%{transform:scale(1)} 92%{transform:scale(.94)} 96%{transform:scale(1)} }
+  .kexp-amp:not(.is-on) .kexp-push-button { animation:kexp-invite-press 6.5s ease-in-out infinite; }
+  .kexp-amp:not(.is-on) .kexp-push-bezel { animation:kexp-off-bezel-pulse 3.8s ease-in-out infinite; }
+  .kexp-amp:not(.is-on) .kexp-push-cap { animation:kexp-off-cap-pulse 3.8s ease-in-out infinite; }
+  .kexp-amp:not(.is-on) .kexp-push-jewel { animation:kexp-off-jewel-pulse 3.8s ease-in-out infinite; }
+  .kexp-amp:not(.is-on) .kexp-power-label,
+  .kexp-amp:not(.is-on) .kexp-push-label { animation:kexp-off-label-pulse 3.8s ease-in-out infinite; }
+
+  /* Rainbow Lane Labs badge: make the clickable glow unmistakable */
+  @keyframes kexp-badge-glow {
+    0%, 100% { filter:brightness(1); box-shadow:0 4px 10px rgba(0,0,0,.52), inset 0 1px 0 rgba(255,240,210,.28), 0 0 8px 1px rgba(244,185,102,.34); }
+    50% { filter:brightness(1.09); box-shadow:0 4px 12px rgba(0,0,0,.52), inset 0 1px 0 rgba(255,240,210,.42), 0 0 20px 4px rgba(244,185,102,.78), 0 0 38px 9px rgba(36,106,115,.34); }
+  }
+  a.kexp-badge { animation-duration:4.8s; }
+  a.kexp-badge:hover { filter:brightness(1.16); }
+  .kexp-badge-logo { filter:drop-shadow(0 0 5px rgba(244,185,102,.55)); }
+
+  /* Taller EQ, original footprint, genuinely independent-looking bar patterns */
+  .kexp-eq { height:44px; gap:5px; padding:5px 10px; }
+  .kexp-eq span { width:5px; height:34px; }
+  @keyframes kexp-eq-a { 0%,100%{transform:scaleY(.30)} 22%{transform:scaleY(.95)} 43%{transform:scaleY(.48)} 67%{transform:scaleY(1)} 84%{transform:scaleY(.55)} }
+  @keyframes kexp-eq-b { 0%,100%{transform:scaleY(.72)} 16%{transform:scaleY(.34)} 39%{transform:scaleY(.88)} 61%{transform:scaleY(.42)} 82%{transform:scaleY(1)} }
+  @keyframes kexp-eq-c { 0%,100%{transform:scaleY(.45)} 28%{transform:scaleY(1)} 47%{transform:scaleY(.30)} 71%{transform:scaleY(.78)} 88%{transform:scaleY(.52)} }
+  @keyframes kexp-eq-d { 0%,100%{transform:scaleY(.90)} 20%{transform:scaleY(.52)} 44%{transform:scaleY(.30)} 63%{transform:scaleY(.96)} 85%{transform:scaleY(.60)} }
+  .kexp-amp.is-on.is-locked .kexp-eq span:nth-child(1)  { animation-name:kexp-eq-a; animation-duration:.79s;  animation-delay:-.13s; }
+  .kexp-amp.is-on.is-locked .kexp-eq span:nth-child(2)  { animation-name:kexp-eq-c; animation-duration:1.13s; animation-delay:-.71s; }
+  .kexp-amp.is-on.is-locked .kexp-eq span:nth-child(3)  { animation-name:kexp-eq-b; animation-duration:.67s;  animation-delay:-.29s; }
+  .kexp-amp.is-on.is-locked .kexp-eq span:nth-child(4)  { animation-name:kexp-eq-d; animation-duration:1.27s; animation-delay:-.94s; }
+  .kexp-amp.is-on.is-locked .kexp-eq span:nth-child(5)  { animation-name:kexp-eq-b; animation-duration:.91s;  animation-delay:-.52s; }
+  .kexp-amp.is-on.is-locked .kexp-eq span:nth-child(6)  { animation-name:kexp-eq-a; animation-duration:1.19s; animation-delay:-.83s; }
+  .kexp-amp.is-on.is-locked .kexp-eq span:nth-child(7)  { animation-name:kexp-eq-d; animation-duration:.73s;  animation-delay:-.21s; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .kexp-amp:not(.is-on) .kexp-push-button,
+    .kexp-amp:not(.is-on) .kexp-push-bezel,
+    .kexp-amp:not(.is-on) .kexp-push-cap,
+    .kexp-amp:not(.is-on) .kexp-push-jewel,
+    .kexp-amp:not(.is-on) .kexp-power-label,
+    .kexp-amp:not(.is-on) .kexp-push-label,
+    a.kexp-badge { animation:none !important; }
+    .kexp-amp:not(.is-on) .kexp-push-jewel { filter:brightness(1.05); box-shadow:0 0 10px 3px rgba(244,185,102,.8); }
+    a.kexp-badge { box-shadow:0 4px 10px rgba(0,0,0,.52), 0 0 16px 3px rgba(244,185,102,.62); }
+  }
+</style>
+
+<style>
+  /* Grille balance: Live Room locked to the radio's true center, badge toned down,
+     quiet model plate counterweights the EQ on the right */
+  .kexp-grille { display:grid; grid-template-columns:1fr auto 1fr; align-items:center; }
+  a.kexp-badge { justify-self:start; font-size:.72rem !important; padding:6px 11px !important; letter-spacing:.10em; }
+  .kexp-badge-logo { height:18px; }
+  @keyframes kexp-badge-glow {
+    0%, 100% { filter:brightness(1); box-shadow:0 4px 10px rgba(0,0,0,.52), inset 0 1px 0 rgba(255,240,210,.28), 0 0 6px 1px rgba(244,185,102,.26); }
+    50% { filter:brightness(1.06); box-shadow:0 4px 12px rgba(0,0,0,.52), inset 0 1px 0 rgba(255,240,210,.38), 0 0 16px 3px rgba(244,185,102,.62), 0 0 28px 6px rgba(36,106,115,.24); }
+  }
+  .kexp-crest { position:relative; left:auto; top:auto; transform:none; justify-self:center; padding:0 4px; }
+  .kexp-crest::before,
+  .kexp-crest::after { content:""; position:absolute; top:50%; width:42px; height:5px; transform:translateY(-50%); pointer-events:none; }
+  .kexp-crest::before { right:calc(100% + 10px);
+    background:radial-gradient(circle at left center, #C47D2B 0 2px, transparent 2.6px),
+               linear-gradient(90deg, transparent, rgba(196,125,43,.75)) center / 100% 1px no-repeat; }
+  .kexp-crest::after { left:calc(100% + 10px);
+    background:radial-gradient(circle at right center, #C47D2B 0 2px, transparent 2.6px),
+               linear-gradient(90deg, rgba(196,125,43,.75), transparent) center / 100% 1px no-repeat; }
+  .kexp-grille-right { justify-self:end; display:flex; align-items:center; gap:10px; }
+  .kexp-model-plate { min-height:32px; box-sizing:border-box; display:flex; align-items:center; padding:7px 10px;
+    border-radius:5px; border:1px solid rgba(196,125,43,.55);
+    background:linear-gradient(180deg, rgba(35,72,61,.72), rgba(23,20,25,.78));
+    color:#D7C6A8; font-size:.62rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; white-space:nowrap;
+    box-shadow:inset 0 1px 0 rgba(255,240,210,.16), inset 0 0 8px rgba(0,0,0,.45); }
+  @media (max-width: 760px) {
+    .kexp-crest::before, .kexp-crest::after { width:24px; }
+    .kexp-crest::before { right:calc(100% + 8px); }
+    .kexp-crest::after { left:calc(100% + 8px); }
+  }
+  @media (max-width: 580px) {
+    .kexp-grille { display:flex; flex-direction:column; justify-content:center; }
+    a.kexp-badge, .kexp-grille-right { justify-self:center; }
+    .kexp-crest::before, .kexp-crest::after { width:28px; }
+    .kexp-crest::before { right:calc(100% + 8px); }
+    .kexp-crest::after { left:calc(100% + 8px); }
+  }
+</style>
+
+<style>
+  /* Solid cabinet colors + model/EQ shared housing */
+  .kexp-faceplate { background:#3C3037; background-image:none; padding-top:10px; }
+  .kexp-amp { background:#262626; background-image:none; }
+  .kexp-handle-strap { border-color:#262626; }
+
+  /* One opaque housing: stacked model label, divider, EQ. Narrower than the
+     separate plate + EQ, so it backs away from the Live Room accent. */
+  .kexp-crest::before, .kexp-crest::after { width:32px; }
+  .kexp-grille-right { gap:10px; padding:6px 10px; border-radius:7px;
+    border:1px solid rgba(196,125,43,.55); background:#171B19;
+    box-shadow:inset 0 1px 0 rgba(255,240,210,.14), inset 0 0 10px rgba(0,0,0,.55), 0 3px 8px rgba(0,0,0,.38); }
+  .kexp-model-plate { min-height:0; padding:0; border:0; border-radius:0; background:none; box-shadow:none;
+    flex-direction:column; align-items:flex-start; justify-content:center; gap:3px; }
+  .kexp-model-plate span { color:#B9A888; font-size:.52rem; font-weight:700; letter-spacing:.20em; line-height:1; }
+  .kexp-model-plate strong { color:#E8D9B8; font-size:.72rem; font-weight:800; letter-spacing:.12em; line-height:1; }
+  .kexp-model-divider { width:1px; height:34px; flex:none; background:rgba(196,125,43,.45); }
+  .kexp-eq { height:38px; padding:0; border:0; background:transparent; box-shadow:none; }
+  .kexp-eq span { height:32px; }
+  @media (max-width: 760px) {
+    .kexp-crest::before, .kexp-crest::after { width:24px; }
+  }
+</style>
+
+<style>
+  /* RLL badge matches the model/EQ housing: dark green-black, gold lettering */
+  a.kexp-badge { background:#171B19; background-image:none; border:1px solid rgba(196,125,43,.55);
+    border-radius:7px; color:#E8D9B8 !important; padding:11px 11px !important; min-height:46px; box-sizing:border-box; }
+  a.kexp-badge span { color:#E8D9B8 !important; text-shadow:0 1px 2px rgba(0,0,0,.55); }
+  .kexp-badge-logo { height:22px; filter:brightness(1.08) drop-shadow(0 0 6px rgba(244,185,102,.65)); }
+</style>
+<style>
+/* dec26-tweaks: styling changes from December 26. Delete this block to undo them. */
+  /* one-line buttons */
+  .btn, .filter-pill { white-space: nowrap; }
+  /* green pill above the headline */
+  .eyebrow { width: fit-content; max-width: 100%; }
+  .eyebrow > span { white-space: nowrap; }
+  .eyebrow { column-gap: 0.35em; flex-wrap: wrap; justify-content: center; text-align: center; }
+  /* section labels in script */
+  .section-kicker { font-size: 1.4rem; margin-bottom: 0; }
+  /* sections alternate linen and stone, with a faint line between them */
+  #work, #recommendations, #contact { background: #FCFBF8; }
+  #resume, #personal { background: #F1EDE4; }
+  #resume, #recommendations, #personal, #contact { border-top: 1px solid var(--border-subtle); border-bottom: 0; }
+  #resume .skills-box { background: #fff; }
+  #resume .timeline-card::before { border-color: #F1EDE4; }
+  /* matching plum lines under the header and above the footer */
+  .site-header { border-bottom: 0; }
+  .site-header::after { content: ""; display: block; height: 4px; background: #5E4B68; }
+  .connect-footer { border-top-width: 4px; }
+  .navbar-toggler:focus { box-shadow: 0 0 0 0.15rem rgba(124, 103, 135, 0.45); }
+  /* menu links stop below the sticky header instead of under it */
+  section[id] { scroll-margin-top: 65px; }
+  .form-control { scroll-margin-top: 110px; }
+  /* pop-ups */
+  #modalImg { width: auto !important; max-width: 100%; max-height: 280px; margin-left: auto; margin-right: auto; }
+  .modal-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0; }
+  .hero-portrait-card img, .polaroid-card img { height: auto; }
+  /* buttons keep their own colours when tapped, pressed or focused (Bootstrap turned them blue or see-through) */
+  .btn-primary, .btn-purple { --bs-btn-color: #fff; --bs-btn-hover-color: #fff; --bs-btn-active-color: #fff; --bs-btn-bg: #5E4B68; --bs-btn-hover-bg: #5E4B68; --bs-btn-hover-border-color: #5E4B68; --bs-btn-active-bg: #47384F; --bs-btn-active-border-color: #47384F; --bs-btn-focus-shadow-rgb: 124, 103, 135; }
+  .btn-cream { --bs-btn-color: #1E2B26; --bs-btn-hover-color: #1E2B26; --bs-btn-active-color: #1E2B26; --bs-btn-bg: #F6F4EF; --bs-btn-hover-bg: #F6F4EF; --bs-btn-hover-border-color: #F6F4EF; --bs-btn-active-bg: #DDD3C2; --bs-btn-active-border-color: #DDD3C2; --bs-btn-focus-shadow-rgb: 196, 125, 43; }
+  .btn-ghost-light { --bs-btn-color: #fff; --bs-btn-hover-color: #fff; --bs-btn-active-color: #fff; --bs-btn-bg: #7C6787; --bs-btn-hover-bg: #7C6787; --bs-btn-hover-border-color: #7C6787; --bs-btn-active-bg: #5E4B68; --bs-btn-active-border-color: #5E4B68; --bs-btn-focus-shadow-rgb: 196, 125, 43; }
+  @media (hover: hover) {
+    .btn-primary, .btn-purple { --bs-btn-hover-bg: #4F3F58; --bs-btn-hover-border-color: #4F3F58; }
+    .btn-cream { --bs-btn-hover-bg: #E9E1D3; --bs-btn-hover-border-color: #E9E1D3; }
+    .btn-ghost-light { --bs-btn-hover-bg: #6B5776; --bs-btn-hover-border-color: #6B5776; }
+  }
+  /* contact form */
+  #contactForm { --issue: #B24C33; }
+  #contactForm .form-control:focus { border-color: #7C6787; box-shadow: 0 0 0 0.2rem rgba(124, 103, 135, 0.28); }
+  #contactForm .form-control.has-issue { border-color: var(--issue); }
+  #contactForm .form-control.has-issue:focus { box-shadow: 0 0 0 0.2rem rgba(178, 76, 51, 0.22); }
+  .field-error { margin: 6px 0 0; color: var(--issue); font-size: 0.88rem; font-weight: 600; line-height: 1.4; }
+  #contactSend:disabled { --bs-btn-disabled-bg: #5E4B68; --bs-btn-disabled-border-color: #5E4B68; }
+  #contactStatus { color: #23483D; font-weight: 600; }
+  #contactStatus:empty { display: none; }
+  #contactStatus.failed, #contactStatus.failed a { color: var(--issue); }
+  #contactStatus a { text-decoration: underline; }
+  #contactSend.has-issue { --bs-btn-hover-bg: var(--issue); --bs-btn-hover-border-color: var(--issue); --bs-btn-active-bg: var(--issue); --bs-btn-active-border-color: var(--issue); --bs-btn-focus-shadow-rgb: 178, 76, 51; background: var(--issue); border-color: var(--issue); }
+  @media (max-width: 900px) {
+    .hero { padding: 32px 0 24px; }
+    .section { padding: 30px 0; }
+  }
+  @media (max-width: 640px) {
+    .section-kicker { font-size: 1.25rem; }
+    .eyebrow { flex-direction: column; align-items: flex-start; text-align: left; padding: 8px 18px; border-radius: 20px; line-height: 1.5; }
+    .eyebrow-dot { display: none; }
+    .filter-bar { flex-wrap: nowrap; gap: 6px; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+    .filter-bar::-webkit-scrollbar { display: none; }
+    .filter-pill { flex: 0 0 auto; padding: 7px 11px; font-size: 0.78rem; }
+  }
+  @media (max-width: 389px) {
+    .filter-bar { gap: 5px; }
+    .filter-pill { padding: 7px 8px; font-size: 0.74rem; }
+  }
+</style>
+<style>
+/* dec26-resize: pictures and radio on smaller screens. Delete this block to undo it. */
+  /* narrow windows and tablets: portrait beside the intro, scrapbook three across */
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr) 260px; gap: 32px; align-items: start; }
+    .hero-portrait-card { padding: 12px; margin-top: 14px; }
+    .hero-portrait-card img { aspect-ratio: 2 / 3; object-fit: cover; object-position: 50% 12%; }
+    .hero-portrait-card .portrait-caption { font-size: 1.4rem !important; padding-top: 8px; }
+    .polaroid-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 20px; }
+    .polaroid-card { padding: 10px 10px 14px; }
+    .polaroid-caption { font-size: 1.5rem; line-height: 1.1; margin-top: 10px; }
+    .polaroid-card .washi-tape { width: 96px; height: 22px; top: -11px; }
+  }
+  /* phones: portrait under the intro, scrapbook two across with Ivy and Ollie side by side */
+  @media (max-width: 700px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+    .hero-portrait-card { width: 100%; max-width: 270px; margin: 0 auto; }
+    .hero-portrait-card img { aspect-ratio: 4 / 5; }
+    .polaroid-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; max-width: 520px; margin: 0 auto; }
+    .polaroid-card { padding: 8px 8px 12px; }
+    .polaroid-caption { font-size: 1.25rem; text-wrap: balance; }
+    .polaroid-card .washi-tape { width: 80px; height: 20px; }
+    .polaroid-card:nth-child(3) { order: 1; }
+    .polaroid-card:nth-child(6) { order: 2; }
+    .modal-backdrop #modalImg { max-height: 240px; }
+  }
+  /* radio: bottom row stays on one line */
+  @media (max-width: 760px) {
+    #kexp-amp-unit .kexp-grille { display: flex; flex-direction: row; flex-wrap: nowrap; justify-content: space-between; gap: 8px; }
+    #kexp-amp-unit .kexp-badge span { white-space: nowrap; }
+    #kexp-amp-unit .kexp-crest::before, #kexp-amp-unit .kexp-crest::after { display: none; }
+  }
+  @media (min-width: 701px) and (max-width: 767px) {
+    .eyebrow { flex-direction: column; align-items: flex-start; text-align: left; padding: 8px 18px; border-radius: 20px; line-height: 1.5; }
+    .eyebrow-dot { display: none; }
+  }
+  @media (max-width: 640px) {
+    #kexp-amp-unit .kexp-model-divider, #kexp-amp-unit .kexp-eq { display: none; }
+  }
+  /* radio on phones: same wide shape and layout as on a computer, with controls big enough to tap */
+  @media (max-width: 580px) {
+    .kexp-amp-wrap { width: auto; margin-left: -18px; margin-right: -18px; }
+    .kexp-handle { width: 120px; }
+    #kexp-amp-unit { padding: 8px; }
+    #kexp-amp-unit .kexp-corner { width: 16px; height: 16px; }
+    #kexp-amp-unit .kexp-corner::after { width: 4px; height: 4px; top: auto; left: auto; right: auto; bottom: auto; margin: 4px; }
+    #kexp-amp-unit .kexp-faceplate { padding: 7px 10px 8px; }
+    #kexp-amp-unit .kexp-topbar { flex-wrap: nowrap; gap: 6px; margin-bottom: 6px; }
+    #kexp-amp-unit .kexp-lamps { gap: 9px; }
+    #kexp-amp-unit .kexp-lamp-item { font-size: 0.58rem; letter-spacing: 0.06em; gap: 4px; white-space: nowrap; }
+    #kexp-amp-unit .kexp-right-top { gap: 8px; }
+    #kexp-amp-unit .kexp-dial-meta { font-size: 0.62rem; letter-spacing: 0.04em; white-space: nowrap; }
+    #kexp-amp-unit .kexp-dial-meta > span:first-child { display: none; }
+    #kexp-amp-unit .kexp-power-unit { flex-direction: row-reverse; width: auto; gap: 7px; padding: 3px 4px 3px 8px; }
+    #kexp-amp-unit .kexp-power-label { display: none; }
+    #kexp-amp-unit .kexp-push-label { margin: 0; font-size: 0.56rem; letter-spacing: 0.08em; white-space: nowrap; }
+    #kexp-amp-unit .kexp-push-button::after { content: ""; position: absolute; inset: -8px; border-radius: 50%; }
+    #kexp-amp-unit .kexp-dial-svg g[font-size] text { font-size: 19px; }
+    #kexp-amp-unit .kexp-dial-svg g[font-size] text:nth-child(even) { display: none; }
+    #kexp-amp-unit .kexp-dial-svg > text { display: none; }
+    #kexp-amp-unit .kexp-controls-row { grid-template-columns: minmax(0, 1fr) 72px; gap: 8px; margin-top: 8px; }
+    #kexp-amp-unit .kexp-knobs { max-width: none; gap: 2px; }
+    #kexp-amp-unit .kexp-knob-unit { min-width: 0; gap: 4px; }
+    #kexp-amp-unit .kexp-knob { width: 40px; height: 40px; transform: none; }
+    #kexp-amp-unit .kexp-knob-label { font-size: 0.56rem; letter-spacing: 0.02em; }
+    #kexp-amp-unit .kexp-vu-box { width: 72px; padding: 3px; }
+    #kexp-amp-unit .kexp-grille { min-height: 0; padding: 7px 8px; gap: 6px; }
+    #kexp-amp-unit a.kexp-badge { font-size: 0.56rem !important; letter-spacing: 0.03em; padding: 4px 7px !important; min-height: 34px; gap: 5px; }
+    #kexp-amp-unit .kexp-badge-logo { height: 16px; }
+    #kexp-amp-unit .kexp-crest { font-size: 0.86rem; padding: 0; }
+    #kexp-amp-unit .kexp-grille-right { padding: 4px 7px; min-height: 34px; box-sizing: border-box; }
+    #kexp-amp-unit .kexp-model-plate strong { font-size: 0.62rem; letter-spacing: 0.04em; }
+  }
+  @media (max-width: 389px) {
+    #kexp-amp-unit .kexp-lamp-item:nth-child(2), #kexp-amp-unit .kexp-grille-right { display: none; }
+    #kexp-amp-unit .kexp-grille { padding: 7px 14px; }
+  }
+  @media (max-width: 345px) {
+    #kexp-amp-unit .kexp-knob { width: 36px; height: 36px; }
+    #kexp-amp-unit .kexp-knob-label { font-size: 0.5rem; letter-spacing: 0; }
+    #kexp-amp-unit .kexp-controls-row { grid-template-columns: minmax(0, 1fr) 54px; }
+    #kexp-amp-unit .kexp-vu-box { width: 54px; }
+    #kexp-amp-unit .kexp-push-label { font-size: 0.5rem; letter-spacing: 0; }
+    #kexp-amp-unit .kexp-power-unit { gap: 4px; padding-left: 5px; }
+    #kexp-amp-unit .kexp-grille { padding: 7px 8px; }
+    #kexp-amp-unit a.kexp-badge { font-size: 0.52rem !important; letter-spacing: 0; }
+  }
+</style>
+<style>
+  /* icons beside the HOME photo caption (Bootstrap Icons: house-door, heart) */
+  .caption-with-icons { display: flex; justify-content: center; align-items: center; gap: 0.24em; white-space: nowrap; }
+  .caption-icon { width: 0.8em; height: 0.8em; flex: none; }
+</style>
+<style>
+  /* green points on the case study cards: pill-shaped like the one above the headline.
+     A fixed radius keeps the ends round on one line and tidy if the text ever wraps. */
+  .featured-points span { border-radius: 20px; padding: 7px 15px; }
+</style>
+<style>
+  /* tan label bars: rounded ends, full width of the card */
+  .case-card .case-tag { border-radius: 20px; padding: 5px 14px; }
+  .timeline-card .timeline-meta { background: var(--bg-muted); border-radius: 20px; padding: 6px 14px; margin: -4px -6px 0; gap: 0 14px; align-items: center; flex-wrap: wrap; }
+  .timeline-card .timeline-meta span:last-child { white-space: nowrap; }
+  .timeline-card h4 { margin-top: 12px; }
+  @media (max-width: 480px) {
+    .case-card .case-tag { padding: 5px 11px; font-size: 0.72rem; }
+    .timeline-card .timeline-meta { font-size: 0.72rem; letter-spacing: 0.04em; }
+  }
+  /* music label: linen pill like the skill chips */
+  .backstage-card .pill { display: inline-block; border-radius: 20px; padding: 6px 13px; font-size: 0.82rem; font-weight: 600; line-height: 1.45; margin-bottom: 4px; background: var(--bg-stone) !important; color: var(--ink-primary) !important; }
+  /* breathing room between section headings and their intros */
+  section h2.section-title + p { margin-top: 10px !important; }
+  /* menu links turn teal when pointed at or reached by keyboard */
+  @media (hover: hover) {
+    .navbar .nav-link:not(.btn):hover { color: var(--pacific-teal) !important; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+  }
+  .navbar .nav-link:not(.btn):focus-visible { color: var(--pacific-teal) !important; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+</style>
+<style>
+  /* career list fades at the bottom until you reach the end, to show there is more to scroll */
+  .timeline-scroll:not(.at-end) { -webkit-mask-image: linear-gradient(#000 calc(100% - 110px), transparent); mask-image: linear-gradient(#000 calc(100% - 110px), transparent); }
+</style>
+<style>
+  /* skill pills match the green points on the case study cards */
+  .skills-box .skill-chip { background: #DCE8DF; border-color: #DCE8DF; color: #23483D; }
+</style>
+<style>
+  /* side by side, the career list is as tall as the column next to it */
+  @media (min-width: 901px) {
+    .resume-layout .timeline-scroll { height: 0 !important; min-height: 100% !important; max-height: none !important; }
+  }
+</style>
+<style>
+  /* course badge beside its Accomplishments line */
+  .badge-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 0 0 10px; }
+  .badge-button { flex: none; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+  .badge-button img { display: block; width: 100%; height: 100%; }
+  @media (hover: hover) { .badge-button:hover { transform: scale(1.08); box-shadow: 0 4px 12px rgba(31, 36, 33, 0.22); } }
+  .badge-button:focus-visible { outline: 3px solid var(--pacific-teal); outline-offset: 3px; }
+  #badgeModal .modal-panel { max-width: 500px; text-align: center; padding: 64px 26px 26px; }
+  #badgeModal img { display: block; width: auto; height: auto; max-width: 100%; max-height: max(300px, calc(86vh - 270px)); margin: 0 auto 18px; border: 1px solid var(--border-subtle); border-radius: 6px; }
+  #badgeModal h3 { font-family: var(--font-serif); margin: 0 0 8px; }
+  #badgeModal p { color: var(--ink-secondary); margin: 0 0 16px; }
+</style>
+<style>@media (max-width: 600px) { #certFrame { height: 56vh !important; } }</style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a href="#" class="brand-mark navbar-brand"><span class="brand-badge">JD</span><span style="text-transform:uppercase;letter-spacing:0.06em;">Jennie Davis</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="#work">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#resume">Experience &amp; Credentials</a></li>
+            <li class="nav-item"><a class="nav-link" href="#personal">Off the Clock</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item"><a href="docs/Jennie_Davis_Resume.pdf" onclick="openResumeModal(event)" class="btn btn-purple ms-lg-2">View Resume</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span>Product Manager &bull; AI Product</span> <span class="eyebrow-dot">&bull;</span> <span>Tech Operations</span></span>
+        <h1>Connecting tech &amp; operations with <em>hands-on product &amp; AI&nbsp;craft.</em></h1>
+        <p class="hero-lead">I've built my career navigating infrastructure, ERP systems, customer operations, marketing, and reporting — serving as the translator between business teams and technical ones. As a two-time Certified ScrumMaster, I bring an agile mindset to complex workflows and keep cross-functional teams aligned.</p>
+        <p class="hero-lead">Today, I'm sharpening my technical edge in a full-stack bootcamp and looking deeper under the hood of AI-powered tools I've built, like <strong>Hire Power</strong>. I've also created two small brands, <strong>Field &amp; Flour</strong> and <strong>Ollie &amp; Ivy</strong>. Now, I'm bridging both worlds with <strong><a href="https://rainbowlanelabs.com" target="_blank" rel="noopener">Rainbow Lane Labs</a></strong>, a dedicated home for my apps.</p>
+        <p class="hero-lead">Serious about the work, never overly serious about myself.</p>
+        <div class="hero-metrics">
+          <div><div class="metric-value">15+ Years</div><div class="metric-label">Tech, Ops &amp; Customer Experience</div></div>
+          <div><div class="metric-value">3 Apps</div><div class="metric-label">Built with AI, incl. Hire Power, with more to come</div></div>
+          <div><div class="metric-value">3 Brands</div><div class="metric-label">Created From Zero</div></div>
+          <div><div class="metric-value">32 Sites</div><div class="metric-label">Telecom Cutover in 13 Weeks, Zero Disruption</div></div>
+        </div>
+      </div>
+      <div class="hero-portrait-card" style="transform:rotate(1.2deg);position:relative;"><div class="washi-tape washi-stripes" aria-hidden="true" style="position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-2deg);z-index:2;"></div>
+        <img src="images/Me.webp" width="1024" height="1536" loading="eager" fetchpriority="high" decoding="async" alt="Jennie on the Riverwalk Trail in fall" />
+        <div class="portrait-caption" style="font-family:var(--font-caption);font-size:1.75rem;font-weight:400;justify-content:center;text-align:center;line-height:1.3;color:#4D5651;"><span>Me on my favorite trail in my favorite season</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Portfolio</div>
+          <h2 class="section-title">Product, Tech &amp; Brand Case Studies</h2>
+        </div>
+        <div class="filter-bar">
+          <button class="filter-pill active" data-filter="all">All Work</button>
+          <button class="filter-pill" data-filter="brands">Brand &amp; Operations</button>
+          <button class="filter-pill" data-filter="product">Product &amp; Tech</button>
+        </div>
+        <p style="color:var(--ink-secondary);margin:0;">An AI copilot I built and rely on daily, systems that kept operations moving, brands created from zero — and the apps I'm building now. Click any card for the story behind it.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12"><article class="case-card card featured" data-id="hire-power" data-link="https://rainbowlanelabs.com/hire-power/" data-link-text="Visit Hire Power" data-linkedin="https://www.linkedin.com/feed/update/urn:li:activity:7535938581920514048/" data-img="images/Hire_Power.webp" data-alt="Hire Power job-search app interface" data-category="product" style="--card-accent:#C2593F;">
+          <span class="case-tag">Featured &bull; AI Product &bull; Redesign Underway</span>
+          <h3>Hire Power</h3>
+          <p>An LLM-powered job-search copilot I built with Claude that powers my daily search. Behind the scenes, a scheduled agent pulls new opportunities, scores roles strictly against verified experience, runs match-versus-gap deep dives, and drafts tailored application materials for my review. Claude recommends, and I decide.</p>
+          <p style="margin-top:14px;"><span class="btn btn-primary">View Case Study</span></p><div class="featured-points"><span>Transparent match scoring</span><span>Human-in-the-loop approvals</span><span>Guardrails: never apply or send on its own</span><span>Daily review of model output</span></div>
+        </article></div>
+        <div class="col-12"><article class="case-card card" data-id="telecom" data-link="#resume" data-link-text="See Career Highlights" data-category="product" style="--card-accent:#246A73;">
+          <span class="case-tag">Technical Program &bull; Animal Supply Co.</span>
+          <h3>Company-Wide Telecom Consolidation</h3>
+          <p>Two phases. First, I migrated 500+ users across 20+ locations from over a dozen legacy phone systems onto ShoreTel Sky. After Mitel acquired ShoreTel, I led the second, company-wide cutover—moving all 32 locations onto a unified RingCentral VoIP platform with standardized call flows, contract-aligned go-lives, and zero service disruption in under 13 weeks.</p>
+          <p style="margin-top:14px;"><span class="btn btn-primary">View Case Study</span></p><div class="featured-points"><span>Phase 1: 500+ users</span><span>Phase 2: all 32 locations in &lt;13 weeks</span><span>Go-lives staged to contract dates</span><span>Zero service disruption</span></div>
+        </article></div>
+        <div class="col-md-6"><article class="case-card card" data-id="pm-ops" data-img="images/ASC_iPad_App.webp" data-alt="iPad ordering app for Animal Supply Co. trade shows" data-linkedin="https://www.linkedin.com/feed/update/urn:li:activity:7535939036511629312/" data-category="product" style="--card-accent:#C47D2B;">
+          <span class="case-tag">Product &amp; Reporting</span>
+          <h3>iPad Ordering App — Animal Supply Co.</h3>
+          <p>Served as product owner and project manager in practice, if not in title—leading cross-functional initiatives to unify stakeholder requirements, automate KPI reporting, and launch a trade-show ordering app that boosted order accuracy by 23% and supported a ~6% lift in sales.</p><p style="margin-top:14px;"><span class="btn btn-primary">View Case Study</span></p>
+        </article></div>
+        <div class="col-md-6"><article class="case-card card" data-id="double-feature" data-link="https://rainbowlanelabs.com/double-feature/" data-link-text="Try the Beta" data-img="images/Double_Feature_Logo.webp" data-alt="Double Feature logo: marquee lights, neon script and a film reel" data-category="product" style="--card-accent:#36558F;">
+          <span class="case-tag">App in Beta</span>
+          <h3>Double Feature</h3>
+          <p>Track everything you watch—TV, tablet, or theater—from Now Playing to Final Credits, and share lists with your crew. Can't decide what to watch? Roll the dice for Tonight's Feature (so far, it's the crowd favorite).</p>
+          <p style="margin-top:14px;"><a class="btn btn-primary" href="https://rainbowlanelabs.com/double-feature/" target="_blank" rel="noopener">Try the Beta</a></p>
+        </article></div>
+        <div class="col-md-6"><article class="case-card card" data-id="field-flour" data-guide="docs/Field-and-Flour-Brand-Guide.pdf" data-img="images/Field_Flour_Logo.webp" data-alt="Field & Flour bakery logo" data-linkedin="https://www.linkedin.com/feed/update/urn:li:activity:7526134177465909248/" data-category="brands" style="--card-accent:#7A9B76;">
+          <span class="case-tag">Pop-Up Bakery</span>
+          <h3>Field &amp; Flour</h3>
+          <p>Took a boutique pop-up bakery from concept to pop-up events—owning brand identity, seasonal menu R&amp;D, pricing, small-batch production, and the end-to-end customer experience.</p><p style="margin-top:14px;"><span class="btn btn-primary">View Brand Guide</span></p>
+        </article></div>
+        <div class="col-md-6"><article class="case-card card" data-id="ollie-ivy" data-guide="docs/Ollie-and-Ivy-Brand-Guide.pdf" data-img="images/Ollie_Ivy_Logo.webp" data-alt="Ollie & Ivy dog treat brand logo" data-category="brands" style="--card-accent:#B85C7A;">
+          <span class="case-tag">Barkery Brand</span>
+          <h3>Ollie &amp; Ivy</h3>
+          <p>Born when Ivy came home sick and finicky after adoption: I formulated a wholesome dog treat line from scratch so everything she ate did her good—and she actually loved it. Her health (and her attitude!) turned around completely.</p><p style="margin-top:14px;"><span class="btn btn-primary">View Brand Guide</span></p>
+        </article></div>
+        <div class="col-md-6"><article class="case-card card" data-id="bootcamp-app" data-img="images/Full_Stack.webp" data-alt="Full-stack web development project artwork" data-linkedin="https://www.linkedin.com/feed/update/urn:li:activity:7533670637815431168/" data-category="product" style="--card-accent:#246A73;">
+          <span class="case-tag">Full Stack Bootcamp</span>
+          <h3>Career &amp; Portfolio Web Project</h3>
+          <p>Responsive web architecture built during the Nucamp Full Stack Bootcamp using semantic HTML5, modern CSS, and Bootstrap—with React and Node.js up next.</p><p style="margin-top:14px;"><span class="btn btn-primary">View Case Study</span></p>
+        </article></div>
+        <div class="col-md-6"><article class="case-card card" data-id="whisk-taker" data-link="https://rainbowlanelabs.com/whisk-taker/" data-link-text="Visit Whisk Taker" data-linkedin="https://www.linkedin.com/feed/update/urn:li:activity:7535939401709694976/" data-img="images/Whisk_Taker.webp" data-alt="Whisk Taker recipe app artwork" data-category="product" style="--card-accent:#5E4B68;">
+          <span class="case-tag">In Redesign</span>
+          <h3>Whisk Taker</h3>
+          <p>An AI-powered recipe app built to scale and convert any recipe, remix elements into custom dishes, and check off ingredients and steps as you cook. That viral six-dozen cupcake recipe? Now it makes six.</p><p style="margin-top:14px;"><span class="btn btn-primary">View Case Study</span></p>
+        </article></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume" class="section resume-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Experience &amp; Credentials</div>
+          <h2 class="section-title">Career Highlights</h2>
+          <p style="color:var(--ink-secondary);margin:0;">15+ years translating between business and technical teams — product ownership, project management, infrastructure, and customer experience. Click any card to expand it.</p>
+        </div>
+      </div>
+      <div class="resume-layout">
+        <div class="resume-left">
+          <div class="skills-box">
+            <h3 style="margin:0 0 12px; font-family:var(--font-serif);">What I Do</h3>
+            <div class="chip-group">
+              <span class="skill-chip">Product Strategy &amp; Roadmapping</span>
+              <span class="skill-chip">Cross-Functional Agile / Scrum</span>
+              <span class="skill-chip">ERP Implementation (AS400)</span>
+              <span class="skill-chip">Acquisition Integration</span>
+              <span class="skill-chip">32-Location Telecom Consolidation</span>
+              <span class="skill-chip">Reporting &amp; Analytics</span>
+              <span class="skill-chip">Systems &amp; Infrastructure</span>
+              <span class="skill-chip">Brand &amp; Go-to-Market</span>
+              <span class="skill-chip">AI Product Building</span>
+              <span class="skill-chip">Bootstrap</span>
+            </div>
+          </div>
+          <div class="skills-box">
+            <h3 style="margin:0 0 10px; font-family:var(--font-serif);">Accomplishments</h3>
+            <p style="margin:0 0 10px;"><strong>Full Stack Web &amp; Mobile App Development</strong><br><span style="color:var(--ink-secondary);">Nucamp &bull; In progress, expected June 2027</span></p>
+            <div class="badge-row"><p style="margin:0;"><strong>Web Development Fundamentals</strong><br><span style="color:var(--ink-secondary);">Nucamp &bull; Completed December 2026</span></p><button type="button" class="badge-button" id="badgeOpen" aria-haspopup="dialog" aria-label="See my Nucamp Web Development Fundamentals certificate"><img src="images/Nucamp-HTML-CSS-Bootstrap-Badge.webp" width="480" height="480" loading="lazy" decoding="async" alt="" /></button></div>
+            <p style="margin:0 0 10px;"><strong>Certified ScrumMaster (CSM)</strong><br><span style="color:var(--ink-secondary);">Scrum Alliance &bull; Recertified 2025</span></p>
+            <p style="margin:0 0 10px;"><strong>Leader of the Pack Award</strong><br><span style="color:var(--ink-secondary);">Animal Supply Co. &bull; 2017</span></p>
+            <p style="margin:0 0 10px;"><strong>Photoshop CC &amp; InDesign CC Mastery</strong><br><span style="color:var(--ink-secondary);">Train Simple &bull; 2015</span></p>
+            <p style="margin:0;"><strong>Web Content Marketing</strong><br><span style="color:var(--ink-secondary);">Pierce College &bull; 2014</span></p>
+          </div>
+<div style="background:linear-gradient(135deg,#5E4B68,#246A73);color:#fff;border-radius:16px;padding:22px;margin-top:18px;"><h3 style="margin:0 0 8px;font-family:var(--font-serif);">Still Building</h3><p style="margin:0 0 14px;color:#EDE8F2;">Build it. Let it fall. Build it again. My Marshmallow Challenge post on prototyping, fear of failure, and staying brave in a job search.</p><a class="btn btn-cream" href="https://www.linkedin.com/feed/update/urn:li:activity:7528960576295915521/" target="_blank" rel="noopener">Read on LinkedIn</a></div>
+        </div>
+        <div class="timeline-scroll">
+          <div class="timeline-card"><div class="timeline-meta"><span>AI Product Building</span><span>2025 – Present</span></div><h4>Independent Projects &amp; Professional Development</h4><p class="timeline-org">Rainbow Lane Labs • Apps Built with AI</p><ul style="color:var(--ink-secondary);margin:0;padding-left:18px;"><li>Built Hire Power with Claude: scheduled opportunity agent, transparent match scoring, human-in-the-loop approvals.</li><li>Shipped Double Feature beta; currently redesigning Whisk Taker recipe app.</li><li>Nucamp Full Stack Web + Mobile Development in progress.</li></ul></div>
+          <div class="timeline-card"><div class="timeline-meta"><span>Creator</span><span>2025 – Present</span></div><h4>Product &amp; Brand Lead</h4><p class="timeline-org">Field &amp; Flour Pop-Up Bakery • Ollie &amp; Ivy Barkery</p><ul style="color:var(--ink-secondary);margin:0;padding-left:18px;"><li>Created two consumer brands from zero: visual identity, brand guides, recipe R&amp;D, pricing.</li><li>Seasonal menus and small-batch production for pop-up events.</li></ul></div>
+          <div class="timeline-card"><div class="timeline-meta"><span>Systems &amp; Infrastructure</span><span>2022 – 2025</span></div><h4>Senior Infrastructure Engineer</h4><p class="timeline-org">Talking Rain Beverage Company • Preston, WA</p><ul style="color:var(--ink-secondary);margin:0;padding-left:18px;"><li>Enterprise infrastructure, automation, and onboarding redesign across corporate and production environments.</li><li>100% SLA compliance, 99% customer satisfaction; HQ procurement delivered 27% under budget.</li></ul></div>
+          <div class="timeline-card"><div class="timeline-meta"><span>IT Support</span><span>Dec 2015 – Jan 2022</span></div><h4>Lead IT Support Technician</h4><p class="timeline-org">Animal Supply Co. • Federal Way, WA</p><ul style="color:var(--ink-secondary);margin:0;padding-left:18px;"><li>Led two telecom consolidations: 500+ users at 20+ locations onto ShoreTel Sky, then all 32 locations onto RingCentral in under 13 weeks with zero service disruption.</li><li>Resolved 53% of team tickets and 38% of all technology department tickets with a 99% SLA rate.</li></ul></div>
+          <div class="timeline-card"><div class="timeline-meta"><span>Marketing</span><span>Dec 2013 – Dec 2015</span></div><h4>Digital Marketing Coordinator</h4><p class="timeline-org">Animal Supply Co. • Federal Way, WA</p><ul style="color:var(--ink-secondary);margin:0;padding-left:18px;"><li>Website UX, digital campaigns, and content partnering with engineering.</li></ul></div>
+          <div class="timeline-card"><div class="timeline-meta"><span>Product Operations &amp; Analytics</span><span>Apr 2013 – Dec 2013</span></div><h4>Process &amp; Reporting Analyst</h4><p class="timeline-org">Animal Supply Co. • Federal Way, WA</p><ul style="color:var(--ink-secondary);margin:0;padding-left:18px;"><li>De facto Product Owner bridging customer service, marketing, and technical teams; KPI dashboards and reporting pipelines.</li><li>iPad trade-show ordering app: boosted order accuracy by 23% and supported a ~6% lift in sales.</li></ul></div>
+          <div class="timeline-card"><div class="timeline-meta"><span>Customer Experience Leadership</span><span>May 2006 – Apr 2013</span></div><h4>Customer Service Development &amp; Operations Manager</h4><p class="timeline-org">Animal Supply Co. • Federal Way, WA</p><ul style="color:var(--ink-secondary);margin:0;padding-left:18px;"><li>Built and led Customer Experience department (~25 employees, 2–4 leads).</li><li>Cut cost per line entry 33% ($0.21 → $0.14); raised productivity 8%.</li></ul></div>
+          <div class="timeline-card"><div class="timeline-meta"><span>Earlier Roles</span><span>Pre-2006</span></div><h4>Operations &amp; Support Roles</h4><p class="timeline-org">Gordon Trucking • Norvanco • Gateway Real Estate</p><ul style="color:var(--ink-secondary);margin:0;padding-left:18px;"><li>Operations, logistics, and customer-facing roles that built the foundation.</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recommendations" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">In Their Words</div>
+          <h2 class="section-title">From the People I've Built With</h2>
+          <p style="color:var(--ink-secondary);margin:0;">Endorsements from LinkedIn, letters of recommendation, and award nominations — click any card to read more.</p>
+        </div>
+      </div>
+      <div class="testimonial-grid">
+        <figure class="testimonial-card" role="button" tabindex="0"><blockquote>&ldquo;Jennie communicates well with both technical and non-technical stakeholders, and she&rsquo;s someone you can rely on to take ownership and drive things forward without constant oversight.&rdquo;</blockquote><figcaption><strong>Roger Andras</strong>Founder &amp; CTO, AiTM Security &bull; worked together at Talking Rain</figcaption></figure>
+        <figure class="testimonial-card" role="button" tabindex="0"><blockquote>&ldquo;While Jennie had no formal IT training or background at the time, I had witnessed her technical capabilities and project management skills and was impressed&hellip; Jennie did an amazing job getting over 500 users converted from independent systems and carriers to one unified national solution.&rdquo;</blockquote><figcaption><strong>Eric Sawyer</strong>Former Director of IT Operations &amp; Infrastructure, Animal Supply Co.</figcaption></figure>
+        <figure class="testimonial-card" role="button" tabindex="0"><blockquote>&ldquo;Her ability to organize and orchestrate a project or event is unparalleled. Because of her excellence in this area, she was made Project Manager for two of our largest company Tradeshow events&hellip;&rdquo;</blockquote><figcaption><strong>Trudy Ferguson</strong>Corporate Director of Marketing, Animal Supply Co.</figcaption></figure>
+        <figure class="testimonial-card" role="button" tabindex="0"><blockquote>&ldquo;Jennie embodies extreme ownership and accountability&hellip; Instead of just resolving tickets and moving them off her plate, she shared knowledge, offered training, and equipped others with tools and tips to be more effective.&rdquo;</blockquote><figcaption><strong>Olivia Blandy</strong>Organizational Change Management Lead, Talking Rain Beverage Company</figcaption></figure>
+        <figure class="testimonial-card" role="button" tabindex="0"><blockquote>&ldquo;She cared about people and continually looked for ways to improve process and efficiency&hellip; Her ability to ask questions to get to the root cause of a problem was superb.&rdquo;</blockquote><figcaption><strong>Tami Jones, MBA</strong>Project Manager, Commercialization &amp; Customer Programs &bull; worked together at Talking Rain</figcaption></figure>
+        <figure class="testimonial-card" role="button" tabindex="0"><blockquote>&ldquo;When an issue came up &mdash; no matter how complex, how many people were involved, or how messy it got &mdash; she stayed with it until it was fully resolved.&rdquo;</blockquote><figcaption><strong>Becca Ebach</strong>Business Analyst Manager, Talking Rain Beverage Company</figcaption></figure>
+        <figure class="testimonial-card" role="button" tabindex="0"><blockquote>&ldquo;She doesn&rsquo;t just fix the problem, she educates, preventing the next problem.&rdquo;</blockquote><figcaption><strong>Lisa Condoluci</strong>Customer Service Supervisor, Animal Supply Co. &bull; Leader of the Pack nomination, 2021</figcaption></figure>
+        <figure class="testimonial-card" role="button" tabindex="0"><blockquote>&ldquo;Jennie tirelessly works to ensure everyone is taken care of&hellip; to help new hires as well as everyone else, do their jobs more effectively right from the start!&rdquo;</blockquote><figcaption><strong>Teammate nomination</strong>Leader of the Pack Award winner (Results-Oriented), Animal Supply Co., 2017</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="personal" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Off the Clock</div>
+          <h2 class="section-title">Bougie Shoes, Concert Tees &amp; Rescue Pups</h2>
+          <p style="color:var(--ink-secondary);">Born in Puyallup, WA and raised near Mt. Rainier — yes, I own an unreasonable number of hoodies and concert tees — and I'm equally known for posh taste in clothing and a ridiculously large shoe collection. Being a Pisces means I'm always drawn to the water, including an annual birthday lake cruise tradition complete with brunch and bottomless mimosas. I love baking (thousands of cupcakes and counting) because it's fascinating how something so scientific can create something so beautiful and delicious. Above all, I spend as much time as possible with my family, including my partner Steven and our two furbabies, Ollie and Ivy.</p>
+        </div>
+      </div>
+
+      <div class="backstage-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <span class="pill" style="background:rgba(255,255,255,0.14); color:#fff;">All-Access Music Pass</span>
+          <div class="eq-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        </div>
+        <h3 style="margin:0 0 10px; font-family:var(--font-serif); color:#fff;">Music Feeds My Soul</h3>
+        <p style="color:#EDE8F2; margin:0 0 16px;">Music in every format fuels my daily life—discovering new tracks on Seattle's independent radio station <a href="https://www.kexp.org" target="_blank" rel="noopener">KEXP</a>, celebrating my favorite holiday <a href="https://recordstoreday.com" target="_blank" rel="noopener">Record Store Day</a> (yes, it's a real holiday!), obsessing over my record collection, or hitting a personal record of <strong>46 live shows in one year</strong>.</p>
+        <div class="kexp-amp-wrap" aria-label="Interactive 90.3 KEXP Seattle vintage mini amp radio tuner">
+    <div class="kexp-handle" aria-hidden="true">
+      <div class="kexp-handle-strap"></div>
+      <div class="kexp-handle-cap"></div>
+      <div class="kexp-handle-cap"></div>
+    </div>
+
+    <div class="kexp-amp is-locked kexp-invite" id="kexp-amp-unit">
+      <span class="kexp-corner tl" aria-hidden="true"></span>
+      <span class="kexp-corner tr" aria-hidden="true"></span>
+      <span class="kexp-corner bl" aria-hidden="true"></span>
+      <span class="kexp-corner br" aria-hidden="true"></span>
+
+      <div class="kexp-piping">
+        <div class="kexp-faceplate">
+          <div class="kexp-topbar">
+            <div class="kexp-lamps" aria-hidden="true">
+              <span class="kexp-lamp-item">
+                <span class="kexp-jewel kexp-jewel-onair"></span>
+                On Air
+              </span>
+              <span class="kexp-lamp-item">
+                <span class="kexp-jewel kexp-jewel-stereo"></span>
+                Stereo
+              </span>
+            </div>
+
+            <div class="kexp-right-top">
+              <div class="kexp-dial-meta" aria-hidden="true">
+                <span>FM &bull; MHz</span>
+                <span class="kexp-freq-readout" id="kexp-readout"><strong>90.3</strong> KEXP</span>
+              </div>
+
+              <!-- Marshall Bat-Style Power Toggle -->
+              <div class="kexp-power-unit">
+                <span class="kexp-power-label" id="kexp-power-text">Power</span>
+                <button type="button" class="kexp-push-button" id="kexp-power-toggle" aria-label="Toggle radio power" aria-pressed="false" title="Push to turn radio On/Off">
+                  <span class="kexp-push-bezel" aria-hidden="true"><span class="kexp-push-cap"><span class="kexp-push-jewel"></span></span></span>
+                </button>
+                <span class="kexp-push-label" aria-hidden="true">Push Me</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="kexp-dial-bezel">
+            <div class="kexp-dial-glass">
+              <svg class="kexp-dial-svg" viewBox="0 0 600 92" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <filter id="kexpNeedleGlow" x="-80%" y="-20%" width="260%" height="140%">
+                    <feGaussianBlur stdDeviation="2.6" result="blur" />
+                    <feMerge>
+                      <feMergeNode in="blur" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
+                </defs>
+
+                <line x1="20" y1="56" x2="580" y2="56" stroke="#2D2724" stroke-width="1.4" opacity="0.65" />
+                <line x1="20" y1="60" x2="580" y2="60" stroke="#C47D2B" stroke-width="0.9" opacity="0.55" />
+
+                <rect class="kexp-station-glow" x="80.5" y="10" width="20" height="72" rx="4" fill="#246A73" />
+                <rect x="82.5" y="54" width="16" height="4.5" rx="2" fill="#246A73" opacity="0.9" />
+
+                <g stroke="#2B2421" stroke-linecap="round">
+                  <line x1="28.0" y1="36" x2="28.0" y2="56" stroke-width="2" />
+                  <line x1="41.6" y1="47" x2="41.6" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="55.2" y1="42" x2="55.2" y2="56" stroke-width="1.4" />
+                  <line x1="68.8" y1="47" x2="68.8" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="82.4" y1="36" x2="82.4" y2="56" stroke-width="2" />
+                  <line x1="90.56" y1="30" x2="90.56" y2="61" stroke="#246A73" stroke-width="2.6" />
+                  <line x1="96.0" y1="47" x2="96.0" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="109.6" y1="42" x2="109.6" y2="56" stroke-width="1.4" />
+                  <line x1="123.2" y1="47" x2="123.2" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="136.8" y1="36" x2="136.8" y2="56" stroke-width="2" />
+                  <line x1="150.4" y1="47" x2="150.4" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="164.0" y1="42" x2="164.0" y2="56" stroke-width="1.4" />
+                  <line x1="177.6" y1="47" x2="177.6" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="191.2" y1="36" x2="191.2" y2="56" stroke-width="2" />
+                  <line x1="204.8" y1="47" x2="204.8" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="218.4" y1="42" x2="218.4" y2="56" stroke-width="1.4" />
+                  <line x1="232.0" y1="47" x2="232.0" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="245.6" y1="36" x2="245.6" y2="56" stroke-width="2" />
+                  <line x1="259.2" y1="47" x2="259.2" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="272.8" y1="42" x2="272.8" y2="56" stroke-width="1.4" />
+                  <line x1="286.4" y1="47" x2="286.4" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="300.0" y1="36" x2="300.0" y2="56" stroke-width="2" />
+                  <line x1="313.6" y1="47" x2="313.6" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="327.2" y1="42" x2="327.2" y2="56" stroke-width="1.4" />
+                  <line x1="340.8" y1="47" x2="340.8" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="354.4" y1="36" x2="354.4" y2="56" stroke-width="2" />
+                  <line x1="368.0" y1="47" x2="368.0" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="381.6" y1="42" x2="381.6" y2="56" stroke-width="1.4" />
+                  <line x1="395.2" y1="47" x2="395.2" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="408.8" y1="36" x2="408.8" y2="56" stroke-width="2" />
+                  <line x1="422.4" y1="47" x2="422.4" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="436.0" y1="42" x2="436.0" y2="56" stroke-width="1.4" />
+                  <line x1="449.6" y1="47" x2="449.6" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="463.2" y1="36" x2="463.2" y2="56" stroke-width="2" />
+                  <line x1="476.8" y1="47" x2="476.8" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="490.4" y1="42" x2="490.4" y2="56" stroke-width="1.4" />
+                  <line x1="504.0" y1="47" x2="504.0" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="517.6" y1="36" x2="517.6" y2="56" stroke-width="2" />
+                  <line x1="531.2" y1="47" x2="531.2" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="544.8" y1="42" x2="544.8" y2="56" stroke-width="1.4" />
+                  <line x1="558.4" y1="47" x2="558.4" y2="56" stroke-width="1" opacity="0.6" />
+                  <line x1="572.0" y1="36" x2="572.0" y2="56" stroke-width="2" />
+                </g>
+
+                <g fill="#231F1D" font-family="Quicksand, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">
+                  <text x="28.0" y="29">88</text>
+                  <text x="82.4" y="29" fill="#246A73">90</text>
+                  <text x="136.8" y="29">92</text>
+                  <text x="191.2" y="29">94</text>
+                  <text x="245.6" y="29">96</text>
+                  <text x="300.0" y="29">98</text>
+                  <text x="354.4" y="29">100</text>
+                  <text x="408.8" y="29">102</text>
+                  <text x="463.2" y="29">104</text>
+                  <text x="517.6" y="29">106</text>
+                  <text x="572.0" y="29">108</text>
+                </g>
+
+                <g class="kexp-station-tag" text-anchor="middle">
+                  <rect x="47" y="65" width="87" height="19" rx="4" fill="#246A73" />
+                  <text x="90.5" y="78" fill="#FAF6EE" font-family="Quicksand, Arial, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.08em">90.3 KEXP</text>
+                </g>
+
+                <text x="572" y="78" text-anchor="end" fill="#766859" font-family="Quicksand, Arial, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.16em">FM &bull; STEREO</text>
+                <text x="300" y="78" text-anchor="middle" fill="#8C7B68" font-family="Quicksand, Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="0.14em">INDEPENDENT RADIO</text>
+
+                <!-- Needle positioned via JS -->
+                <g id="kexp-needle-pos">
+                  <g class="kexp-needle-hum">
+                    <line x1="0" y1="6" x2="0" y2="85" stroke="#C47D2B" stroke-width="5.5" opacity="0.45" filter="url(#kexpNeedleGlow)" />
+                    <line x1="0" y1="6" x2="0" y2="85" stroke="#C2593F" stroke-width="2.6" stroke-linecap="round" />
+                    <line x1="0" y1="9" x2="0" y2="82" stroke="#FFD6A0" stroke-width="0.9" opacity="0.82" />
+                    <polygon points="-5.5,6 5.5,6 0,14" fill="#C2593F" stroke="#7A2E1D" stroke-width="0.7" />
+                    <circle cx="0" cy="84" r="3" fill="#C47D2B" stroke="#7A2E1D" stroke-width="0.8" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="kexp-controls-row">
+            <div class="kexp-knobs">
+              <div class="kexp-knob-unit">
+                <button type="button" class="kexp-knob" id="kexp-btn-vol" aria-label="Adjust volume" title="Click to adjust volume">
+                  <span class="kexp-knob-tick" id="kexp-tick-vol"></span>
+                </button>
+                <span class="kexp-knob-label">Volume</span>
+              </div>
+              <div class="kexp-knob-unit">
+                <button type="button" class="kexp-knob" id="kexp-btn-bass" aria-label="Adjust bass" title="Click to adjust bass">
+                  <span class="kexp-knob-tick" id="kexp-tick-bass"></span>
+                </button>
+                <span class="kexp-knob-label">Bass</span>
+              </div>
+              <div class="kexp-knob-unit">
+                <button type="button" class="kexp-knob" id="kexp-btn-treble" aria-label="Adjust treble" title="Click to adjust treble">
+                  <span class="kexp-knob-tick" id="kexp-tick-treble"></span>
+                </button>
+                <span class="kexp-knob-label">Treble</span>
+              </div>
+              <div class="kexp-knob-unit">
+                <button type="button" class="kexp-knob" id="kexp-btn-tune" aria-label="Tune FM station" title="Tuning — find 90.3">
+                  <span class="kexp-knob-tick" id="kexp-tick-tune"></span>
+                </button>
+                <span class="kexp-knob-label">Tuning</span>
+              </div>
+            </div>
+
+            <div class="kexp-vu-box" aria-hidden="true">
+              <div class="kexp-vu-window">
+                <svg class="kexp-vu-svg" viewBox="0 0 110 50" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M 18.5 29.2 A 43 43 0 0 1 75.2 14" fill="none" stroke="#246A73" stroke-width="2" stroke-linecap="round" />
+                  <path d="M 75.2 14 A 43 43 0 0 1 91.5 29.2" fill="none" stroke="#C2593F" stroke-width="2.5" stroke-linecap="round" />
+                  <g stroke="#231F1D" stroke-width="1" stroke-linecap="round">
+                    <line x1="24.4" y1="26.3" x2="29" y2="30.1" />
+                    <line x1="38.1" y1="15.7" x2="40.6" y2="21.2" />
+                    <line x1="55" y1="12" x2="55" y2="18" />
+                    <line x1="71.9" y1="15.7" x2="69.4" y2="21.2" />
+                    <line x1="85.6" y1="26.3" x2="81" y2="30.1" />
+                  </g>
+                  <text x="55" y="42" text-anchor="middle" fill="#4D4237" font-family="Quicksand, Arial, sans-serif" font-size="8.5" font-weight="800" letter-spacing="0.16em">SIGNAL</text>
+                  <g class="kexp-vu-needle">
+                    <line x1="55" y1="52" x2="55" y2="11" stroke="#C2593F" stroke-width="1.8" stroke-linecap="round" />
+                  </g>
+                  <circle cx="55" cy="49" r="5" fill="#1F2421" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="kexp-grille">
+          <a class="kexp-badge" href="https://wajo.ai/d/bd3a25b9-6ee0-40f3-baf9-b62f28f3c256" target="_blank" rel="noopener" title="Rainbow Lane Labs — beta feedback hub" style="text-decoration:none;">
+            <img class="kexp-badge-logo" loading="lazy" decoding="async" src="images/Rainbow_Lane_Labs_Logo_Transparent.png" alt="" aria-hidden="true" />
+            <span>Rainbow Lane Labs</span>
+          </a>
+
+          <div class="kexp-crest">Live Room</div>
+
+          <div class="kexp-grille-right">
+            <div class="kexp-model-plate" aria-hidden="true"><span>Model</span><strong>RLL-903</strong></div>
+            <span class="kexp-model-divider" aria-hidden="true"></span>
+            <div class="kexp-eq" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+        <audio id="radioIntro" src="mp3s/jennies-rotation-radio-intro-FINAL.mp3" preload="metadata"></audio><audio id="rotationMusic" src="mp3s/2026-12-18_Portfolio_Mix_v1_8.mp3" loop preload="metadata"></audio>
+        
+      </div>
+
+      <div class="gallery-toolbar">
+        <h3 style="margin:0; font-family:var(--font-serif);">The Scrapbook</h3>
+      </div>
+
+      <div class="polaroid-grid">
+        <figure class="polaroid-card" style="margin:0;"><div class="washi-tape washi-plaid" aria-hidden="true"></div><img src="images/GotchaDay.webp" width="900" height="900" loading="lazy" decoding="async" alt="Jennie holding Ollie and Ivy on Gotcha Day 2025" /><figcaption class="polaroid-caption">Gotcha Day 2025</figcaption></figure>
+        <figure class="polaroid-card" style="margin:0;"><div class="washi-tape washi-floral" aria-hidden="true"></div><img src="images/TheFamily.webp" width="900" height="900" loading="lazy" decoding="async" alt="Jennie, Steven, Ollie and Ivy on a family walk in Wright Park" /><figcaption class="polaroid-caption">Fall Day in Wright Park</figcaption></figure>
+        <figure class="polaroid-card" style="margin:0;"><div class="washi-tape washi-meadow" aria-hidden="true"></div><img src="images/BFFs.webp" width="900" height="900" loading="lazy" decoding="async" alt="Jennie at a concert with friends" /><figcaption class="polaroid-caption">My happy place – at a show</figcaption></figure>
+        <figure class="polaroid-card" style="margin:0;"><div class="washi-tape washi-purple-lattice" aria-hidden="true"></div><img src="images/IvyRose.webp" width="900" height="900" loading="lazy" decoding="async" alt="Photo collage of Ivy Rose in coats, on grass, and sleeping" /><figcaption class="polaroid-caption">Tiny, sweet, & a little bit spicy</figcaption></figure>
+        <figure class="polaroid-card" style="margin:0;"><div class="washi-tape washi-botanical" aria-hidden="true"></div><img src="images/OllieJames.webp" width="900" height="900" loading="lazy" decoding="async" alt="Photo collage of Ollie James on walks, in sweaters, and making expressions" /><figcaption class="polaroid-caption">100% sweetheart, 100% goofball</figcaption></figure>
+        <figure class="polaroid-card" style="margin:0;"><div class="washi-tape washi-chevron" aria-hidden="true"></div><img src="images/Home.webp" width="900" height="900" loading="lazy" decoding="async" alt="Photo collage of Pacific Northwest home scenes: water, Mt. Rainier, forest trails, and Crystal Village" /><figcaption class="polaroid-caption caption-with-icons"><svg class="caption-icon bi bi-house-door" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4z"/></svg><span>HOME</span><svg class="caption-icon bi bi-heart" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/></svg></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <div id="caseModal" class="modal-backdrop" onclick="if(event.target===this)this.classList.remove('open')">
+    <div class="modal-panel">
+      <button class="modal-close" onclick="document.getElementById('caseModal').classList.remove('open')" aria-label="Close">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+    <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+  </svg>
+</button>
+      <h3 id="modalTitle" style="font-family:var(--font-serif); margin:0 0 12px;"></h3>
+      <img id="modalImg" alt="" decoding="async" style="width:100%;border-radius:12px;margin-bottom:14px;display:none;"><p id="modalBody" style="color:var(--ink-secondary); margin:0;"></p><p class="modal-actions"><a id="modalLink" class="btn btn-primary" href="#" style="display:none;"></a><a id="modalGuide" class="btn btn-primary" href="#" target="_blank" rel="noopener" style="display:none;">Open Brand Guide (PDF)</a><a id="modalLinkedIn" class="btn btn-primary" href="#" target="_blank" rel="noopener" style="display:none;">See the LinkedIn post</a></p>
+    </div>
+  </div>
+
+  <div id="badgeModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="badgeTitle">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="badgeClose" aria-label="Close">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+      </button>
+      <img src="images/Nucamp-Web-Development-Certificate.webp" width="1100" height="1426" loading="lazy" decoding="async" alt="Nucamp Certificate of Completion for Jennie Davis, Web Development Fundamentals Bootcamp, December 24, 2026" />
+      <h3 id="badgeTitle">Web Development Fundamentals</h3>
+      <p>Successful completion of the HTML, CSS, Bootstrap course.</p>
+      <a class="btn btn-primary" id="certOpen" href="docs/Nucamp-Web-Development-Fundamentals-Certificate.pdf" aria-haspopup="dialog">Open Certificate (PDF)</a>
+    </div>
+  </div>
+
+  <div id="certModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="certTitle">
+    <div class="modal-panel" style="max-width:920px;width:100%;">
+      <button type="button" class="modal-close" id="certClose" aria-label="Close certificate">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+      </button>
+      <h3 id="certTitle" style="font-family:var(--font-serif); margin:0 40px 6px 0;">Nucamp Certificate — Web Development Fundamentals</h3>
+      <p style="margin:0 0 14px;"><a href="docs/Nucamp-Web-Development-Fundamentals-Certificate.pdf" target="_blank" rel="noopener">Open or download the PDF</a></p>
+      <iframe id="certFrame" title="Nucamp Web Development Fundamentals certificate PDF" style="width:100%;height:68vh;border:1px solid var(--border-subtle);border-radius:12px;background:#fff;"></iframe>
+    </div>
+  </div>
+
+  <div id="resumeModal" class="modal-backdrop" onclick="if(event.target===this)closeResumeModal()">
+    <div class="modal-panel" style="max-width:920px;width:100%;">
+      <button class="modal-close" onclick="closeResumeModal()" aria-label="Close resume">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+      </button>
+      <h3 style="font-family:var(--font-serif); margin:0 0 6px;">Jennie Davis — Resume</h3>
+      <p style="margin:0 0 14px;"><a href="docs/Jennie_Davis_Resume.pdf" target="_blank" rel="noopener">Open or download the PDF</a></p>
+      <iframe id="resumeFrame" title="Jennie Davis resume PDF" style="width:100%;height:68vh;border:1px solid var(--border-subtle);border-radius:12px;background:#fff;"></iframe>
+    </div>
+  </div>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-kicker">Contact</div>
+      <h2 class="section-title">Send me a Message</h2>
+      <p style="color:var(--ink-secondary);">Prefer email? Write to me at <a href="mailto:jenniemdavis@gmail.com">jenniemdavis@gmail.com</a>.</p>
+      <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="max-width:760px;margin:0;">
+        <input type="hidden" name="subject" value="New message from jenniemdavis.com" />
+        <p hidden><label>Leave this empty: <input type="text" name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;"><div class="mb-3"><label for="contactName" class="form-label">Name</label><input type="text" class="form-control" id="contactName" name="name" autocomplete="name" required aria-describedby="contactNameError" /><p class="field-error" id="contactNameError" hidden></p></div><div class="mb-3"><label for="contactEmail" class="form-label">Email</label><input type="email" class="form-control" id="contactEmail" name="email" autocomplete="email" required aria-describedby="contactEmailError" /><p class="field-error" id="contactEmailError" hidden></p></div></div>
+        <div class="mb-3"><label for="contactMessage" class="form-label">Message</label><textarea class="form-control" id="contactMessage" name="message" rows="3" required aria-describedby="contactMessageError"></textarea><p class="field-error" id="contactMessageError" hidden></p></div>
+        <button type="submit" id="contactSend" class="btn btn-primary">Send Message</button>
+        <p id="contactStatus" class="mt-3" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="connect-footer" id="connect">
+    <div class="container">
+      <h2>Let's connect.</h2>
+      <p>Exploring Product Manager, AI Product, Product Operations, and Technical Program Management roles in the Greater Seattle / Tacoma area.</p>
+      <div class="connect-actions">
+        <a class="btn btn-ghost-light" href="mailto:jenniemdavis@gmail.com" title="jenniemdavis@gmail.com">Email</a>
+        <a class="btn btn-cream" href="https://www.linkedin.com/in/jenniemdavis" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-cream" href="https://rainbowlanelabs.com" target="_blank" rel="noopener">Rainbow Lane Labs</a>
+      </div>
+      <div class="footer-row"><span>Jennie Davis &bull; Puyallup, WA</span><span><a href="mp3s/2026-12-18_Portfolio_Mix_v1_8_credits.txt" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Music credits</a></span><span>&copy; 2026 Rainbow Lane Labs</span></div>
+    </div>
+  </footer>
+
+  <script>
+    const details = {
+      "hire-power": "THE PROBLEM\nJob searching means hours of scanning postings, guessing at fit, and rewriting the same materials for every role. I wanted a tool that does the legwork without ever overstating my experience or acting for me.\n\nMY ROLE\nProduct owner. I own the vision, written specs, release testing, and ship decisions; Claude builds to the specs. I use it every day, so I'm also its most demanding user.\n\nWHAT IT DOES\n• A scheduled Claude agent runs regularly to find new roles from my saved search titles, recheck existing postings, and send a summary.\n• Transparent match scores credit only verified experience. Match-versus-gap deep dives flag must-haves and knockout requirements, and prompt me to fill real gaps into an Experience Bank.\n• Job tools: an ATS check, suggested resume edits I accept or reject one by one, cover letters where every sentence can be traced to a source, and outreach drafts with LinkedIn character counters.\n\nKEY DECISIONS\n• Guardrails over autonomy: the agent never deletes, applies, sends email or messages, or closes a posting on a guess. Status it can't confirm stays \"unknown.\"\n• Scam and duplicate postings go to a review flow instead of being silently dropped.\n• Honesty is a feature: claims the resume or Experience Bank can't support are flagged, not credited.\n• I review the AI's output daily and turn what I find into standing rules.\n\nREDESIGN UNDERWAY\nHire Power is being redesigned with a fresh UI and improved UX.\n\nWHAT'S NEXT\nA small eval set of cases with known right answers (duplicates, scam screening, location and pay rules, match scoring, gap-analysis honesty) so every rule change gets a before-and-after result.\n\nClaude recommends, and I decide.",
+      "telecom": "THE PROBLEM\nAnimal Supply Co. ran phones through more than a dozen different systems and carriers nationwide: inconsistent call handling, scattered contracts, and no single place to manage it.\n\nPHASE 1: SHORETEL SKY\nMy first big IT project. Owning the company website and being the resident AS400 expert, and the only person our programmer trusted to make programming changes, made IT a natural next step. I converted 500+ users at 20+ locations from independent systems and carriers to one ShoreTel Sky platform, then became the company's phone system administrator.\n\nPHASE 2: EVERY LOCATION, ONE STANDARD\nThen Mitel acquired ShoreTel, putting us back with the vendor we had just left, while other carrier contracts were coming up for renewal. I led the second, more comprehensive consolidation: every one of our 32 locations moved onto a single RingCentral VoIP platform.\n• Staged each go-live around contract renewal dates, with everything finished before the ShoreTel contract officially ended.\n• Standardized phone trees, options, and greetings company-wide, with location-specific options where needed and an operator option routed to a company-wide admin queue, so callers could always reach a person.\n• Led real-time go-live bridges during each cutover to share status and make go/no-go and rollback calls.\n\nRESULT\nAll 32 locations moved in under 13 weeks with zero service disruption.",
+      "double-feature": "Keep track of the shows and movies you watch, from Now Playing to Final Credits. Roll the dice for Tonight's Feature when you can't decide.",
+      "field-flour": "Run like a product launch: I defined the brand and visual identity, developed and tested a seasonal menu, set pricing, planned small-batch production, and designed the customer experience for pop-up events. The brand guide below documents the identity system.",
+      "ollie-ivy": "Started with one very specific user: Ivy, who came home sick and finicky after adoption. I developed wholesome small-batch treat formulations she would actually eat, then worked through packaging and unit economics to turn them into a sister brand to Field & Flour. The brand guide below documents the identity system.",
+      "pm-ops": "My first major product owner application: replacing a 500+ page printed catalog and faxed trade-show orders at Animal Supply Co. with an iPad ordering app that boosted order accuracy by 23% and supported a ~6% lift in sales. Build with the people who use it, not just for them.",
+      "bootcamp-app": "This portfolio is my working bootcamp project from the Nucamp Full Stack Web & Mobile Development program (expected June 2027): semantic HTML5, modern CSS, Bootstrap 5 layout, and vanilla JavaScript for the filters, modals, and contact form, plus the Web Audio API behind the Live Room radio. React and Node.js are next.",
+      "whisk-taker": "An AI-powered recipe app built to scale and convert any recipe, remix elements into custom dishes, and check off ingredients and steps as you cook. That viral six-dozen cupcake recipe? Now it makes six.\n\nREDESIGN UNDERWAY\nWhisk Taker is being redesigned with a fresh UI and improved UX."
+    };
+    function openResumeModal(e){if(e)e.preventDefault();var f=document.getElementById("resumeFrame");if(!f.src)f.src="docs/Jennie_Davis_Resume.pdf";document.getElementById("resumeModal").classList.add("open");}
+    function closeResumeModal(){document.getElementById("resumeModal").classList.remove("open");}
+    document.addEventListener("keydown",function(e){if(e.key==="Escape"){closeResumeModal();document.getElementById("caseModal").classList.remove("open");}});
+    document.querySelectorAll(".filter-pill").forEach((pill) => {
+      pill.addEventListener("click", () => {
+    document.querySelectorAll(".filter-pill").forEach((p) => p.classList.remove("active"));
+        pill.classList.add("active");
+        const f = pill.dataset.filter;
+        document.querySelectorAll(".case-card").forEach((c) => c.parentElement.classList.toggle("d-none", f !== "all" && c.dataset.category !== f));
+      });
+    });
+    document.querySelectorAll(".case-card").forEach((card) => {
+      card.addEventListener("click", (event) => {
+        if (event.target.closest("a")) return;
+        document.getElementById("modalTitle").textContent = card.querySelector("h3").textContent;
+        document.getElementById("modalBody").textContent = details[card.dataset.id] || ""; var mi=document.getElementById("modalImg"); if(card.dataset.img){mi.src=card.dataset.img;mi.alt=card.dataset.alt||"";mi.style.display="block";}else{mi.style.display="none";} var mg=document.getElementById("modalGuide"); if(card.dataset.guide){mg.href=card.dataset.guide;mg.style.display="inline-flex";}else{mg.style.display="none";} var mk=document.getElementById("modalLink"); if(card.dataset.link){mk.href=card.dataset.link;mk.textContent=card.dataset.linkText;if(card.dataset.link[0]==="#"){mk.removeAttribute("target");mk.removeAttribute("rel");}else{mk.target="_blank";mk.rel="noopener";}mk.style.display="inline-flex";}else{mk.style.display="none";} var ml=document.getElementById("modalLinkedIn"); if(card.dataset.linkedin){ml.href=card.dataset.linkedin;ml.textContent="See the LinkedIn post";ml.style.display="inline-flex";}else{ml.style.display="none";}
+        document.getElementById("caseModal").classList.add("open");
+      });
+    });
+    document.querySelectorAll(".swatch-item").forEach((item) => {
+      item.addEventListener("click", () => {
+        if (navigator.clipboard) navigator.clipboard.writeText("." + item.dataset.washi);
+      });
+    });
+    const recommendations = {"Roger Andras": {"text": "I worked with Jennie for three years at Talking Rain, where she consistently delivered strong results across Microsoft-centric infrastructure and end-user computing. Jennie has a solid technical foundation across Windows Server, Active Directory/Azure AD, and Microsoft 365, and she knows how to apply it in ways that improve real-world operations. She played a key role in modernizing onboarding and offboarding workflows, automating repetitive support tasks, and tightening identity and access controls to reduce risk across the environment. She also stood out operationally—handling a high volume of support and infrastructure work while maintaining strong service quality and user satisfaction. Whether working through complex issues, coordinating with vendors, or supporting cross-functional initiatives, Jennie brought a structured, solutions-oriented approach that made a measurable impact. From a team perspective, Jennie communicates well with both technical and non-technical stakeholders, and she’s someone you can rely on to take ownership and drive things forward without constant oversight. Jennie was a valuable contributor to the team… I’d confidently recommend her to any organization looking for a technically capable and dependable infrastructure professional.", "source": "Excerpt from a LinkedIn recommendation, March 2026", "linkedin": true}, "Eric Sawyer": {"text": "I had the pleasure working with Jennie Davis for several years at Animal Supply Company. I have seen Jennie succeed in many roles from customer service, to marketing and most recently her position in IT support services. Jennie is passionate about her job and cares deeply about the quality and accuracy of the work she does. Jennie was by far the most organized member of the IT services team. She is task oriented and demonstrates excellent attention to detail.\n\nJennie transitioned to my IT department in a unique way. Several years ago, Marketing was being moved from Federal Way, WA to Irving, TX. … While Jennie had no formal IT training or background at the time, I had witnessed her technical capabilities and project management skills and was impressed. I approached Jennie to join my IT Services team to assist with a major project we were beginning. We were planning to move our entire company to single phone platform with ShoreTel Sky and had over a dozen different phone systems and telecom carriers in over 20 locations nationwide at the time. Jennie did an amazing job getting over 500 users converted from independent systems and carriers to one unified national solution. After the phone system was transitioned it only made sense for her to become our phone system administrator. We also utilized Jennie’s extensive knowledge of Animal Supply’s business processes and systems to transition her into a full time IT support role on our helpdesk.\n\nAfter transitioning fully to IT, I saw Jennie truly grow in every way. She quickly learned the necessary skills to be successful in an IT support role and embraced the new challenge. She became one of my best assets for providing consistent support and first-time resolution on IT service tickets.\n\nI can confidently recommend Jennie in an IT Services or Helpdesk your company may have a need for.", "source": "Excerpt from a letter of recommendation, March 2019", "linkedin": false}, "Trudy Ferguson": {"text": "I was initially impressed with Jennie Davis’ enthusiasm, communication skills and professional demeanor when I hired her as a Digital Marketing Coordinator/Event Support at Animal Supply Company’s West Division. While she reported to me, she consistently exceeded all my expectations, and I heartily endorse her…\n\nJennie is reliable, dedicated and eternally upbeat. Her ability to organize and orchestrate a project or event is unparalleled. Because of her excellence in this area, she was made Project Manager for two of our largest company Tradeshow events in 2014 held in Tacoma, WA and Napa Valley, CA (excess of 800 attendees at each event). Jennie oversaw all aspects from team travel, entertainment, vendors, show set up (over 100 booths), registration, ordering, budget, staffing, cocktail reception and a sit-down hosted vineyard dinner for 600.\n\nJennie is a team player, she embraces change, and has the ability to work with minimal supervision and unwavering commitment exceeding a projects expectations. She is creative, is a great editor, expert at computer programs including design software, and understands how to navigate in the social media universe.\n\nOrganized and diligent, Jennie quickly learned new technology systems including web design and storefront back house functionality. Jennie is the hardest working person I know—she’s a top-performer and has my highest recommendation…", "source": "Excerpt from a letter of recommendation, January 2015", "linkedin": false}, "Olivia Blandy": {"text": "I worked with Jennie in the same department but different sub-teams. Working with Jennie was such an enjoyable experience. I knew if Jennie was supporting something I had an issue on, it was going to get resolved timely and completely. Jennie brings an infectious energy that inspires people to take action, and she approaches every challenge with determination and creativity. She never gives up on solving a problem, and not just the surface-level issue, but the underlying root causes. Her curiosity and depth of thinking consistently elevated the quality of our team’s work. Jennie embodies extreme ownership and accountability. Her work ethic is exceptional, and she sees things through with a level of commitment that sets her apart. What I admired most is that she paired this drive with a genuine desire to make the experience better for everyone around her. Instead of just resolving tickets and moving them off her plate, she shared knowledge, offered training, and equipped others with tools and tips to be more effective. She truly cares about the whole employee experience and invests the time to make it better. I highly recommend Jennie!", "source": "LinkedIn recommendation, December 2025", "linkedin": true}, "Tami Jones, MBA": {"text": "Jennie and I worked together at Talking Rain where she was a Sr. Infrastructure Engineer. Her knowledge around IT stretches far beyond the intricate details needed to do that job well. She cared about people and continually looked for ways to improve process and efficiency. She handled every situation with grace and with a learning/servant attitude. Her ability to ask questions to get to the root cause of a problem was superb. Jennie will thrive in any organization. I highly recommend her and guarantee she will far exceed your expectations!", "source": "LinkedIn recommendation, March 2026", "linkedin": true}, "Becca Ebach": {"text": "I had the absolute pleasure of working alongside Jennie for four years at Talking Rain. While we were in the same organization (me on the business analysis side, her on the infrastructure and help desk side), we didn’t report to one another — but we collaborated often, and I quickly learned she’s one of those people you can always count on. Jennie is the definition of accountable. When an issue came up — no matter how complex, how many people were involved, or how messy it got — she stayed with it until it was fully resolved. She doesn’t just troubleshoot systems; she sees things through with care, persistence, and a calm presence that keeps everyone else grounded. What really stands out about Jennie, though, is who she is as a person. She’s engaged, outgoing, and genuinely builds culture wherever she goes. She doesn’t just fix problems — she connects with people. I can’t tell you how many times she checked in to see how I was doing, or asked about my family (and, of course, my dogs). That kind of empathy and humanity makes a huge difference on any team. Jennie is the kind of teammate everyone hopes for — dependable, kind, and deeply invested in doing great work and lifting others up along the way. Any team would be lucky to have her.", "source": "LinkedIn recommendation, October 2025", "linkedin": true}, "Lisa Condoluci": {"text": "Jennie is very fast and responsive whenever help is needed from IT. She sees things through and offers help and advice that goes above and beyond - she doesn't just fix the problem, she educates, preventing the next problem. I had a long time issue with Mitel and Jennie provided the necessary support to keep it top of mind. The issue ended up resolving itself, but I know Jennie was prepared to do whatever needed to solve the problem and having someone like that in your corner is key. I appreciate Jennie and know she is always there to help my team.", "source": "", "linkedin": false}, "Teammate nomination": {"text": "Jennie tirelessly works to ensure everyone is taken care of. She works all hours, including evenings and weekends, to help new hires as well as everyone else, do their jobs more effectively right from the start!", "source": "", "linkedin": false}};
+    document.querySelectorAll(".testimonial-card").forEach((card) => {
+      const name = card.querySelector("figcaption strong").textContent;
+      const rec = recommendations[name];
+      const open = () => {
+        const role = document.createElement("span");
+        role.className = "rec-role";
+        role.textContent = card.querySelector("figcaption").textContent.replace(name, "") + (rec.source ? "\n" + rec.source : "");
+        document.getElementById("modalTitle").textContent = name;
+        document.getElementById("modalBody").replaceChildren(role, "\u201c" + rec.text + "\u201d");
+        document.getElementById("modalImg").style.display = "none";
+        document.getElementById("modalGuide").style.display = "none";
+        document.getElementById("modalLink").style.display = "none";
+        const link = document.getElementById("modalLinkedIn");
+        link.textContent = "See it on LinkedIn";
+        link.href = "https://www.linkedin.com/in/jenniemdavis/details/recommendations/";
+        link.style.display = rec.linkedin ? "inline-flex" : "none";
+        document.getElementById("caseModal").classList.add("open");
+      };
+      card.addEventListener("click", open);
+      card.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") { event.preventDefault(); open(); }
+      });
+    });
+  var resumeDetails={"Independent Projects & Professional Development": ["After a layoff, chose to be intentional about my next career move while continuing to build, learn, and solve problems.", "Product Owner, AI Applications: own the vision, requirements, release testing, and ship decisions for three apps built with Claude (Hire Power, Whisk Taker, Double Feature), with Claude building to written specs.", "Hire Power, an LLM-powered job search app, scores job matches, runs gap analyses, and drafts tailored resumes, cover letters, and interview prep; a scheduled Claude agent runs regularly to find jobs, recheck postings, and send a summary.", "Defined the agent\u2019s guardrails and human handoffs (no deletions, applications, outbound email, or closing a posting on a guess), designed scam and duplicate review flows, and turned daily AI-output reviews into standing rules.", "Built two brands, Field & Flour (bakery) and Ollie & Ivy (pet treats), and ran pop-up bakery sales; developing <a href=\"https://rainbowlanelabs.com\" target=\"_blank\" rel=\"noopener\">Rainbow Lane Labs</a> as the home for my apps.", "Continuing professional development in product ownership, Agile/Scrum, business systems, process improvement, customer experience, and AI-assisted workflows, including full-stack web and mobile development (Nucamp)."], "Senior Infrastructure Engineer": ["Defined business requirements and workflow design for onboarding/offboarding with HR, IT, Facilities, and hiring managers; automated provisioning to deliver day-one-ready devices and access and reduce early support requests.", "Replaced fragmented legacy onboarding/offboarding processes with automated, mobile-friendly scripts, reducing manual support desk effort from hours to minutes.", "Ran A/B and user acceptance tests with HR, hiring managers, and IT before rollout, comparing old and new onboarding and offboarding forms and design variations.", "Owned offboarding as the single point of contact and proactively reviewed user access across on-prem and Azure Active Directory, Intune, Microsoft licensing and apps, and business systems; ran monthly contractor and vendor access reviews, built a temp/contractor intake form that captured contract end dates, and set up automated HR notifications.", "Conducted the company\u2019s first Active Directory audit in years, removing lingering third-party access and replacing widespread shared accounts with individual profiles plus staff training.", "Partnered with Security to develop an Access Management portal with multi-tier approval and provisioning for internal and external access requests; supported quarterly access reviews for owned assets.", "Supported a Security-led cleanup of 100+ shadow applications: tracked down each one\u2019s users and owners, then moved teams to existing approved applications, transferred ownership or admin access to IT, or deactivated them.", "Represented IT in vendor and SaaS approval decisions, evaluating platforms against security and access requirements and coordinating sign-off with procurement and leadership.", "Drove adoption of Microsoft 365 (Teams, SharePoint, Azure) as the standard collaboration platform, reducing licensing costs an estimated 15\u201320%, related tickets 15%+, and troubleshooting time 25\u201330%.", "Automated high-volume infrastructure and support tasks with PowerShell, cutting recurring task time by up to 36%.", "Took over at-risk technology equipment procurement for the new headquarters build-out and three-to-two building consolidation, negotiating it 27% under budget and delivering two weeks before the move-in deadline.", "Led the new Workday timeclock setup, design, installation, and testing for three warehouse locations as part of the company\u2019s HRIS rollout.", "Diagnosed an HRIS integration failure that disabled an executive\u2019s account and handled most of the recovery across Active Directory, Azure Active Directory, Microsoft 365, SharePoint, and Teams, keeping him working and relaying missed messages; earned his formal commendation, then partnered with HR to overhaul contractor setup to prevent repeats.", "Administered Teams Phone as the primary phone system (call routing, queues, user setup) and held global admin access across Microsoft 365, hybrid, on-premises, and virtual environments.", "Carried the team\u2019s highest ticket volume while maintaining 100% SLA compliance, a 10-hour average resolution time, and 99% customer satisfaction.", "Acted as senior team member and de facto alternate manager: interviewed and helped hire, trained new staff, and led the team when the manager was out.", "Recertified as a ScrumMaster in 2025 after identifying leadership\u2019s interest in Agile, positioning the team ahead of the move to Scrum."], "Lead IT Support Technician": ["Led the company\u2019s first major telecom consolidation, converting 500+ users at 20+ locations from more than a dozen independent phone systems and carriers to a unified ShoreTel Sky platform; became the company\u2019s phone system administrator.", "After Mitel acquired ShoreTel, led a second, company-wide consolidation of 12+ telecom companies onto a single RingCentral VoIP platform with zero service disruption, updating call flows at all 32 locations in under 13 weeks; staged go-lives around contract renewals to finish before the ShoreTel contract ended, and ran live go-live bridges to share status and make go/no-go and rollback calls.", "Designed consistent phone trees (IVR) and greetings for every location, with location-specific options where needed and an operator option routed to a company-wide admin queue, so callers could always reach a person.", "Scouted, vetted, and led adoption of Freshworks (Freshdesk) for ticketing, chat, reporting, and a centralized knowledge base, replacing four separate tools and helping other departments build their own ticket queues.", "Owned end-to-end AS400 ERP support, requirements, customization, and reporting, translating operational needs into user-friendly system enhancements; led installations, migrations, and upgrades.", "Built and supported VoIP and traditional phone systems, including call queues, auto attendants, menu routing, provisioning, and troubleshooting.", "Resolved 53% of team tickets and 38% of all technology department tickets with a 99% SLA rate and 10-hour resolution time (vs. 16-hour team average); fastest first response at 50 minutes (vs. 2-hour team average).", "Became the go-to partner for departments frustrated with their tools; brought unsanctioned tools under IT management, consolidated or replaced them, then trained staff and wrote SOPs.", "Defined SOPs for HR onboarding/offboarding and IT hardware lifecycle, moved onboarding and offboarding from static Word documents to online forms, and built knowledge base documentation, canned ticket responses, application training, and regular IT operational reports for leadership.", "Carried product data and image auditing into the IT role, reconciling product records between the AS400 ERP and vendor data and enforcing consistent naming conventions; partnered with buyers, vendors, and the customer experience team to spot and resolve discrepancies quickly.", "Mentored junior technicians, served as liaison between IT and non-technical staff, and improved help desk ticketing workflows."], "Digital Marketing Coordinator": ["Retained to handle critical website work when marketing moved to the new Texas headquarters, reporting directly to the CEO; made a fact-based case to keep a product-information database overhaul on course, avoiding months of rework and protecting the rollout deadline.", "Designed the user experience for customer-facing databases and web properties in the proprietary CRM, partnering with engineering on layout, functionality, data structure, and QA for B2B ordering and vendor access.", "Built landing pages and multichannel campaigns (email, online, mobile, direct mail) and analyzed performance to refine strategy; reorganized website navigation and functionality around how customers shopped and ordered and what vendors needed.", "Owned product image and data quality for the B2B website: sourced and formatted product photos to keep every item current and accurate, and reviewed and audited product data for completeness and consistency.", "Project-managed trade shows and events with 800+ attendees, managing vendor relationships and event budgets.", "Managed a large digital asset library and built training materials and presentations for multiple departments."], "Process & Reporting Analyst": ["Selected for a new role leading large-scale, high-level projects such as acquisitions, while continuing to shape the customer experience and the direction of the Customer Experience team.", "Defined product vision, UX design, and requirements for a new iPad-based electronic ordering app, designing screens and ordering flows with and for outside and inside sales (customer experience) teams, B2B customers, and vendors, and partnering with engineering from concept to launch; improved order accuracy 23%, gave vendors real-time access, and contributed to a ~6% sales increase.", "Launched the app at SuperZoo, then reused its framework to load new promotions and featured vendors for a company-run trade show, also serving as that show\u2019s event manager.", "Wrote relational queries in the AS400 ERP (joins, filters, aggregations; SQL-equivalent) to build ad hoc and scheduled reports for four outside sales reps and executives, replacing reports that were not meeting their needs.", "Analyzed business data and built dashboards and reports that informed leadership decisions; automated recurring reporting to reduce errors.", "Led acquisition transitions: trained and transitioned employees from each acquired company, moved their systems and processes onto company platforms, and partnered with the company\u2019s asset manager and vendors to keep, bridge, or cancel each system, negotiating contracts when needed."], "Customer Service Development & Operations Manager": ["Built and led the Customer Experience department (around 25 employees with 2\u20134 leads): started as Customer Service Area Manager over the Oregon team, added Washington, created and ran the returns and credits team, and ultimately managed the entire department.", "Reorganized regional teams into teams by specialty or need, with reps in specialized roles (including inside sales) and a path to grow beyond customer service agent.", "Led hiring, onboarding, performance reviews, and cross-department training programs.", "Resolved escalations from high-profile and dissatisfied accounts routed by Sales, turning frustrated clients into long-term advocates.", "Set requirements and priorities for ERP and CRM upgrades, wrote test plans, and oversaw QA in a semi-formal Agile environment; led the AS400 ERP implementation and website modernization (search, richer product content).", "Reduced payroll as a percentage of gross profit by 1.18%, cut cost per line entry 33% (from $0.21 to $0.14) and raised productivity 8% (lines per hour) by moving customers from phone/fax to EDI, web parsers, and email ordering.", "Established KPIs and SLAs (lines per hour by order type, rep, accuracy, and cost per line), tracking no-touch, partial, and fully manual orders separately; ran weekly team and monthly department reviews and reported KPIs to executives.", "Ran SPIFFs and partnered with sales and vendors on new products, lines, and promotions; the team soft-sold to small accounts without outside sales reps.", "Directed system and reporting integration for acquired wholesalers, training incoming staff and preparing data for ERP/CRM upload.", "Managed logistics, vendors, and sales coordination for large trade shows and events."], "Product & Brand Lead": ["Created Field & Flour (2025), a boutique pop-up bakery, from concept to pop-up events: visual identity, brand guide, seasonal menu R&D, pricing, small-batch production, and customer experience.", "Created Ollie & Ivy (added August 2026), a wholesome dog treat line, after Ivy came home sick and finicky: formulation, packaging, and unit economics.", "Building a third brand, <a href=\"https://rainbowlanelabs.com\" target=\"_blank\" rel=\"noopener\">Rainbow Lane Labs</a>, as the home for my apps."], "Operations & Support Roles":["<strong>Account Representative \u2022 Business Development Support</strong><br><span style=\"font-family:var(--font-sans);font-size:.92rem;\">Gordon Trucking \u2022 Pacific, WA</span>","Managed event planning, travel, market research, bid support, data management, and special projects. Served as an AS400 subject matter expert, producing recurring custom reports for internal and external stakeholders. Managed vendor relationships and supported accurate, on-time order processing.","<strong>Assistant Supervisor \u2022 Account Executive</strong><br><span style=\"font-family:var(--font-sans);font-size:.92rem;\">Norvanco International Logistics \u2022 Kent, WA</span>","Oversaw key international accounts including Panasonic, Capcom, Chef\u2019n, and Spin Master; supervised a team of six account associates. Coordinated new product releases, vendor relationships, sales and performance reporting, and inventory movement to support accurate, on-time receipt and fulfillment for business and consumer customers.","<strong>Marketing & Listing Coordinator</strong><br><span style=\"font-family:var(--font-sans);font-size:.92rem;\">Gateway Real Estate \u2022 Puyallup, WA</span>","Created property marketing materials including flyers, newspaper advertising, and signage; maintained website and MLS listings; and coordinated open houses and broker previews. Prepared listing packages and managed scheduling for photography, staging, property tours, and lockboxes."]};document.querySelectorAll(".timeline-card").forEach(function(c){c.style.cursor="pointer";c.addEventListener("click",function(){document.getElementById("modalTitle").textContent=c.querySelector("h4").textContent;var title=c.querySelector("h4").textContent;var bullets=resumeDetails[title];document.getElementById("modalBody").innerHTML=bullets?"<ul style=\"padding-left:20px;line-height:1.7;\">"+bullets.map(function(b){return /Gordon Trucking|Norvanco|Gateway Real Estate/.test(b)&&b.startsWith("<strong>")?"<li style=\"list-style:none;margin:14px 0 6px -20px;font-family:var(--font-serif);font-weight:700;font-size:1.05rem;\">"+b+"</li>":"<li style=\"margin-bottom:10px;\">"+b+"</li>";}).join("")+"</ul>":c.innerHTML;var mi=document.getElementById("modalImg");mi.style.display="none";document.getElementById("modalGuide").style.display="none";document.getElementById("modalLinkedIn").style.display="none";document.getElementById("caseModal").classList.add("open");});});
+  </script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    (function() {
+      const amp = document.getElementById('kexp-amp-unit');
+      const audio = document.getElementById('rotationMusic');
+      const intro = document.getElementById('radioIntro');
+      let musicStarted = false;
+      intro.addEventListener('ended', () => { musicStarted = true; syncRadioState(); });
+      const powerBtn = document.getElementById('kexp-power-toggle');
+      const powerText = document.getElementById('kexp-power-text');
+      const readout = document.getElementById('kexp-readout');
+      const needle = document.getElementById('kexp-needle-pos');
+
+      const btnVol = document.getElementById('kexp-btn-vol');
+      const tickVol = document.getElementById('kexp-tick-vol');
+      const btnBass = document.getElementById('kexp-btn-bass');
+      const tickBass = document.getElementById('kexp-tick-bass');
+      const btnTreble = document.getElementById('kexp-btn-treble');
+      const tickTreble = document.getElementById('kexp-tick-treble');
+      const btnTune = document.getElementById('kexp-btn-tune');
+      const tickTune = document.getElementById('kexp-tick-tune');
+
+      let isOn = false;
+
+      // Volume steps (0.25 -> 0.5 -> 0.75 -> 1.0)
+      const volSteps = [
+        { val: 0.25, deg: -65 },
+        { val: 0.50, deg: -15 },
+        { val: 0.75, deg: 28 },
+        { val: 1.00, deg: 75 }
+      ];
+      let volIdx = 2; // Default 75%
+
+      // Bass & Treble steps
+      const toneSteps = [
+        { db: -4, deg: -50 },
+        { db: 0,  deg: 0 },
+        { db: 5,  deg: 46 }
+      ];
+      let bassIdx = 1;
+      let trebleIdx = 2;
+
+      // FM Dial Stations (Exact SVG X-coordinates matching your 88-108 scale)
+      const stations = [
+        { freq: '88.5',  label: '<strong>88.5</strong> STATIC', x: 41.6,   deg: -85, clear: false },
+        { freq: '90.3',  label: '<strong>90.3</strong> KEXP',   x: 90.56,  deg: -38, clear: true  },
+        { freq: '94.9',  label: '<strong>94.9</strong> STATIC', x: 215.7,  deg: 12,  clear: false },
+        { freq: '101.5', label: '<strong>101.5</strong> STATIC',x: 395.2,  deg: 64,  clear: false },
+        { freq: '106.1', label: '<strong>106.1</strong> STATIC',x: 520.3,  deg: 112, clear: false }
+      ];
+      let stationIdx = 1; // Starts locked on 90.3 KEXP
+
+      // Web Audio API setup for Static Noise + Bass/Treble EQ
+      let audioCtx, staticGain, bassFilter, trebleFilter;
+      let audioRouted = false;
+
+      function initWebAudio() {
+        if (!audioCtx) {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new AudioContext();
+
+          // White noise generator for off-station static
+          const bufferSize = audioCtx.sampleRate * 2;
+          const noiseBuffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+          const output = noiseBuffer.getChannelData(0);
+          for (let i = 0; i < bufferSize; i++) {
+            output[i] = Math.random() * 2 - 1;
+          }
+
+          const whiteNoise = audioCtx.createBufferSource();
+          whiteNoise.buffer = noiseBuffer;
+          whiteNoise.loop = true;
+
+          // Bandpass filter makes static sound like authentic analog FM hiss
+          const staticFilter = audioCtx.createBiquadFilter();
+          staticFilter.type = 'bandpass';
+          staticFilter.frequency.value = 1400;
+          staticFilter.Q.value = 0.7;
+
+          staticGain = audioCtx.createGain();
+          staticGain.gain.value = 0;
+
+          whiteNoise.connect(staticFilter).connect(staticGain).connect(audioCtx.destination);
+          whiteNoise.start();
+
+          // Route audio through Bass & Treble EQ if same-origin / allowed
+          try {
+            if (!audioRouted && /^https?:$/.test(window.location.protocol)) {
+              const source = audioCtx.createMediaElementSource(audio);
+              const introSource = audioCtx.createMediaElementSource(intro);
+              bassFilter = audioCtx.createBiquadFilter();
+              bassFilter.type = 'lowshelf';
+              bassFilter.frequency.value = 200;
+
+              trebleFilter = audioCtx.createBiquadFilter();
+              trebleFilter.type = 'highshelf';
+              trebleFilter.frequency.value = 3000;
+
+              source.connect(bassFilter); introSource.connect(bassFilter); bassFilter.connect(trebleFilter).connect(audioCtx.destination);
+              audioRouted = true;
+            }
+          } catch (e) {
+            // Fallback: standard HTML5 volume still works if CORS blocks WebAudio routing
+          }
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+      }
+
+      function syncRadioState() {
+        const station = stations[stationIdx];
+        const currentVol = volSteps[volIdx].val;
+
+        // Update Dial Needle & Readout
+        needle.style.transform = `translateX(${station.x}px)`;
+        readout.innerHTML = station.label;
+        amp.classList.toggle('is-locked', station.clear);
+
+        // Update EQ Filters if active
+        if (bassFilter) bassFilter.gain.value = toneSteps[bassIdx].db;
+        if (trebleFilter) trebleFilter.gain.value = toneSteps[trebleIdx].db;
+
+        if (!isOn) {
+          audio.pause(); intro.pause();
+          if (staticGain) staticGain.gain.value = 0;
+          return;
+        }
+
+        audio.volume = currentVol; intro.volume = currentVol;
+
+        if (station.clear) {
+          if (staticGain) staticGain.gain.value = 0;
+          if (musicStarted || audio.currentTime > 0) { audio.play().catch(() => {}); }
+          else if (intro.currentTime > 0 && !intro.paused) { /* already announcing */ }
+          else if (intro.currentTime > 0) { intro.play().catch(() => {}); }
+          else { clearTimeout(window.__kexpIntroTimer); window.__kexpIntroTimer = setTimeout(() => { if (isOn && stations[stationIdx].clear) intro.play().catch(() => {}); }, 1600); }
+        } else {
+          audio.pause(); intro.pause();
+          if (staticGain) staticGain.gain.value = currentVol * 0.14; // Realistic FM hiss level
+        }
+      }
+
+      // 1. Bat Power Toggle
+      powerBtn.addEventListener('click', () => {
+        initWebAudio();
+        isOn = !isOn;
+        amp.classList.remove('kexp-invite'); amp.classList.toggle('is-on', isOn);
+        powerBtn.setAttribute('aria-pressed', String(isOn));
+        powerText.textContent = 'Power';
+        syncRadioState();
+      });
+
+      // 2. Volume Knob
+      btnVol.addEventListener('click', () => {
+        volIdx = (volIdx + 1) % volSteps.length;
+        tickVol.style.transform = `rotate(${volSteps[volIdx].deg}deg)`;
+        syncRadioState();
+      });
+
+      // 3. Bass Knob
+      btnBass.addEventListener('click', () => {
+        bassIdx = (bassIdx + 1) % toneSteps.length;
+        tickBass.style.transform = `rotate(${toneSteps[bassIdx].deg}deg)`;
+        syncRadioState();
+      });
+
+      // 4. Treble Knob
+      btnTreble.addEventListener('click', () => {
+        trebleIdx = (trebleIdx + 1) % toneSteps.length;
+        tickTreble.style.transform = `rotate(${toneSteps[trebleIdx].deg}deg)`;
+        syncRadioState();
+      });
+
+      // 5. Tuning Knob
+      btnTune.addEventListener('click', () => {
+        if (!isOn) initWebAudio();
+        stationIdx = (stationIdx + 1) % stations.length;
+        tickTune.style.transform = `rotate(${stations[stationIdx].deg}deg)`;
+        syncRadioState();
+      });
+    })();
+  </script>
+<style>
+.timeline-scroll{height:1100px!important;max-height:1100px!important;overflow-y:auto!important;padding:4px 14px 4px 44px!important;margin-left:6px;position:relative;background-image:linear-gradient(#C9BBA6,#C9BBA6)!important;background-size:2px 100%!important;background-position:10px 0!important;background-repeat:no-repeat!important;}
+.timeline-card{position:relative;background:#fff;border:1px solid #DED8CC;border-radius:14px;padding:20px 22px;margin-bottom:16px;}
+.timeline-card::before{content:'';position:absolute;left:-40px;top:50%;transform:translateY(-50%);width:12px;height:12px;border-radius:50%;background:#C2593F;border:2px solid #FCFBF8;z-index:2;}
+</style>
+<script>
+  /* contact form: friendly messages in the page's own style */
+  (function () {
+    var form = document.getElementById("contactForm"), send = document.getElementById("contactSend"), tried = false;
+    var words = { contactName: "Please add your name.", contactEmail: "Please add your email.", contactMessage: "Please write a message." };
+    form.noValidate = true;
+    function check() {
+      var first = null;
+      Object.keys(words).forEach(function (id) {
+        var field = document.getElementById(id), note = document.getElementById(id + "Error"), text = "";
+        if (!field.value.trim()) text = words[id];
+        else if (!field.validity.valid) text = "Please check this email address.";
+        field.classList.toggle("has-issue", !!text);
+        if (text) field.setAttribute("aria-invalid", "true"); else field.removeAttribute("aria-invalid");
+        note.textContent = text;
+        note.hidden = !text;
+        if (text && !first) first = field;
+      });
+      send.classList.toggle("has-issue", !!first);
+      return first;
+    }
+    /* send the message through Netlify Forms, without leaving the page */
+    var note = document.getElementById("contactStatus"), label = send.textContent, sending = false;
+    function say(text, failed) {
+      note.textContent = text;
+      note.classList.toggle("failed", !!failed);
+    }
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (sending) return;
+      say("");
+      var first = check();
+      tried = !!first;
+      if (first) { first.focus(); return; }
+      var name = form.elements.name.value.trim(), message = form.elements.message.value.trim();
+      form.elements.subject.value = "Portfolio message from " + name;
+      /* Netlify receives messages on jenniemdavis.com. A copy hosted on Firebase or GitHub can't, so it opens the visitor's email app instead. */
+      if (/\.(web\.app|firebaseapp\.com|github\.io)$/.test(location.hostname)) {
+        location.href = "mailto:jenniemdavis@gmail.com?subject=" + encodeURIComponent("Portfolio message from " + name) + "&body=" + encodeURIComponent(message);
+        say("Your email app should open with this message ready to send. If it doesn\u2019t, please write to jenniemdavis@gmail.com.");
+        return;
+      }
+      var data = new URLSearchParams(new FormData(form));
+      data.set("form-name", "contact");
+      var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 20000);
+      sending = true;
+      send.disabled = true;
+      send.textContent = "Sending\u2026";
+      fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: data.toString(), signal: stop.signal })
+        .then(function (reply) {
+          if (!reply.ok) throw new Error("Not accepted: " + reply.status);
+          form.reset();
+          say("Thank you! Your message is on its way to me.");
+        })
+        .catch(function () {
+          say("Sorry, your message didn\u2019t send. Please try again, or ", true);
+          var link = document.createElement("a");
+          link.href = "mailto:jenniemdavis@gmail.com?subject=" + encodeURIComponent("Portfolio message from " + name) + "&body=" + encodeURIComponent(message);
+          link.textContent = "email me directly";
+          note.append(link, ".");
+        })
+        .finally(function () {
+          clearTimeout(timer);
+          sending = false;
+          send.disabled = false;
+          send.textContent = label;
+        });
+    });
+    form.addEventListener("input", function () { if (tried) check(); });
+  })();
+
+  /* close mobile nav after a link is tapped, then go to the section */
+  (function () {
+    var nav = document.getElementById("mainNav");
+    nav.addEventListener("click", function (e) {
+      var a = e.target.closest("a");
+      if (!a || !nav.classList.contains("show") || !window.bootstrap) return;
+      var id = a.getAttribute("href");
+      if (id.charAt(0) === "#") {
+        e.preventDefault();
+        nav.addEventListener("hidden.bs.collapse", function () { document.querySelector(id).scrollIntoView(); history.pushState(null, "", id); }, { once: true });
+      }
+      bootstrap.Collapse.getOrCreateInstance(nav, { toggle: false }).hide();
+    });
+    /* pop-up button that points to a section closes the pop-up first */
+    document.getElementById("modalLink").addEventListener("click", function () {
+      if (this.getAttribute("href").charAt(0) === "#") document.getElementById("caseModal").classList.remove("open");
+    });
+  })();
+</script>
+<script>
+  (function () {
+    var list = document.querySelector(".timeline-scroll");
+    if (!list) return;
+    function update() { list.classList.toggle("at-end", list.scrollTop + list.clientHeight >= list.scrollHeight - 12); }
+    list.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  })();
+</script>
+<script>
+  (function () {
+    var modal = document.getElementById("badgeModal"), opener = document.getElementById("badgeOpen"), closer = document.getElementById("badgeClose");
+    function close() { if (!modal.classList.contains("open")) return; modal.classList.remove("open"); opener.focus({ preventScroll: true }); }
+    opener.addEventListener("click", function () { modal.classList.add("open"); closer.focus({ preventScroll: true }); });
+    closer.addEventListener("click", close);
+    modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") close();
+      if (e.key === "Tab" && modal.classList.contains("open")) { e.preventDefault(); var link = modal.querySelector("a"); (document.activeElement === closer ? link : closer).focus(); }
+    });
+  })();
+</script>
+<script>
+  /* certificate PDF opens in the page, in the same viewer style as the resume */
+  (function () {
+    var card = document.getElementById("badgeModal"), viewer = document.getElementById("certModal"), link = document.getElementById("certOpen"),
+        frame = document.getElementById("certFrame"), closer = document.getElementById("certClose"), badge = document.getElementById("badgeOpen");
+    function close() { if (!viewer.classList.contains("open")) return; viewer.classList.remove("open"); badge.focus({ preventScroll: true }); }
+    link.addEventListener("click", function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      if (!frame.src) frame.src = link.getAttribute("href");
+      card.classList.remove("open");
+      viewer.classList.add("open");
+      closer.focus({ preventScroll: true });
+    });
+    closer.addEventListener("click", close);
+    viewer.addEventListener("click", function (e) { if (e.target === viewer) close(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  })();
+</script>
+</body>
+</html>

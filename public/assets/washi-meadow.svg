@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="36" viewBox="0 0 180 36">
+  <defs>
+    <pattern id="p" width="30" height="36" patternUnits="userSpaceOnUse">
+      <rect width="30" height="36" fill="#FAF4E8" fill-opacity="0.9"/>
+      <circle cx="8" cy="11" r="3.2" fill="#D98A2B" fill-opacity="0.85"/>
+      <circle cx="21" cy="23" r="3.8" fill="#5E4B68" fill-opacity="0.75"/>
+      <circle cx="22" cy="9" r="2.5" fill="#C2593F" fill-opacity="0.8"/>
+      <circle cx="9" cy="26" r="2.5" fill="#246A73" fill-opacity="0.75"/>
+    </pattern>
+  </defs>
+  <polygon points="0,0 180,0 176,6 180,12 176,18 180,24 176,30 180,36 0,36 4,30 0,24 4,18 0,12 4,6" fill="url(#p)"/>
+</svg>
