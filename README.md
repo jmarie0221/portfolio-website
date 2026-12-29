@@ -4,6 +4,8 @@ My personal portfolio website, built as the final project for Nucamp's Web Devel
 
 **Live site:** https://jenniemdavis.com
 
+**Firebase copy:** https://jennie-davis-portfolio.web.app
+
 ![Top of the portfolio on a computer](screenshots/home-desktop.png)
 
 ## Overview
